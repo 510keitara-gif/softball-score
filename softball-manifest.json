@@ -1,0 +1,25 @@
+{
+  "id": "./softball_ver8_7.html",
+  "name": "ソフトボール簡単スコア",
+  "short_name": "ソフトスコア",
+  "lang": "ja",
+  "start_url": "./softball_ver8_7.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f6f4",
+  "theme_color": "#141414",
+  "icons": [
+    {
+      "src": "./softball-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./softball-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

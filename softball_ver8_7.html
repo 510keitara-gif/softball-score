@@ -1,10 +1,11 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ソフトボール簡単スコア Ver.8.8 復帰・インストール改善版</title><meta name="theme-color" content="#141414"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="ソフトスコア"><link rel="apple-touch-icon" sizes="180x180" href="./softball-icon-180.png"><link rel="icon" type="image/png" sizes="192x192" href="./softball-icon-192.png"><link rel="manifest" href="./softball-manifest.json"><style>:root{font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;color:#142b27;background:#f2f6f4}*{box-sizing:border-box}body{margin:0;padding:14px 12px 80px;max-width:750px;margin:auto}h1{font-size:21px;margin:7px 0}h2{font-size:17px;margin:0 0 10px}.panel{background:white;border-radius:15px;padding:14px;margin:12px 0;box-shadow:0 1px 6px #0001}button,input,select{font:inherit}button{border:0;border-radius:10px;padding:11px 12px;background:#e7efeb;color:#153b30;font-weight:650;cursor:pointer}button.primary{background:#146b4c;color:white}button.warn{background:#fff0e9;color:#9b3a17}button:disabled{opacity:.45}input,select{border:1px solid #ccd9d3;border-radius:8px;padding:9px;min-width:0;background:white}input[type=number]{width:70px}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row>*{flex-shrink:0}.grow{flex:1;min-width:90px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.grid button{min-height:48px}.muted{font-size:12px;color:#63746e}.score{width:100%;border-collapse:collapse;text-align:center;font-size:13px}.score th,.score td{padding:7px 3px;border-bottom:1px solid #e5ede8}.score th:first-child,.score td:first-child{text-align:left;white-space:nowrap}.pill{display:inline-block;padding:5px 10px;background:#dcefe4;border-radius:20px;font-weight:700}.diamond{position:relative;width:165px;height:160px;margin:5px auto 14px}.base{position:absolute;transform:rotate(45deg);width:44px;height:44px;border:2px solid #4e8e72;background:#fff;border-radius:5px}.base.on{background:#f2bc48}.base span{display:block;transform:rotate(-45deg);text-align:center;line-height:40px;font-size:12px}.b2{left:61px;top:5px}.b1{right:3px;top:60px}.b3{left:3px;top:60px}.home{position:absolute;left:68px;bottom:0;font-size:23px}.tabs{display:flex;gap:7px}.tabs button{flex:1}.active{background:#146b4c;color:white}table.roster{width:100%;border-collapse:collapse}.roster td{padding:4px 2px}.roster input{width:100%;padding:7px 4px;font-size:14px}.roster .num{width:44px}.roster .pos{width:45px}.notice{background:#fff8e8;border-radius:9px;padding:9px;font-size:12px;line-height:1.5}.hidden{display:none}.small{font-size:12px}.stat{overflow:auto}#photoPreview{max-width:100%;max-height:230px;object-fit:contain}.photoPick{display:inline-block;background:#e7efeb;color:#153b30;border-radius:10px;padding:11px 12px;font-weight:650;cursor:pointer}.photoPick input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}.photoPick:focus-within{outline:2px solid #146b4c}.avatar{width:46px;height:46px;object-fit:cover;border-radius:50%;border:2px solid #c9ddd2;vertical-align:middle}.avatar.small{width:30px;height:30px}.photoCell{display:flex;align-items:center;gap:5px}.photoCell input{max-width:100%}.photoHelp{font-size:12px;color:#526b60}.tempPanel{border:1px solid #d7e7db;padding:10px;border-radius:12px;margin-top:12px;background:#f7fbf8}.base{width:54px;height:54px}.base span{font-size:10px;line-height:15px;padding-top:4px;word-break:break-all}.b2{left:56px}.b1{right:0}.b3{left:0}[hidden]{display:none!important}#online{order:-1}</style><style id="team-proto-css">.teamBadge{background:#e8f3ee;border-radius:9px;padding:8px;margin:8px 0}.teamBox{border:1px solid #d9e6df;padding:10px;border-radius:10px;margin-top:9px}.teamBox input{max-width:100%}.teamBox button{margin:3px}.teamHelp{font-size:12px;color:#526b60;line-height:1.6}.teamDanger{background:#fff2e9;padding:9px;border-radius:9px;font-size:12px}</style><style>[hidden]{display:none!important}.viewerGrid86{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}.viewerGrid86 button{min-height:64px;font-size:16px;border-radius:12px}.viewerGrid86 button[aria-pressed=true]{outline:3px solid #147d65;outline-offset:2px}#liveScore{font-size:20px;font-weight:700;line-height:1.6;overflow-wrap:anywhere;background:#e8f3ee;padding:16px;border-radius:12px}#history84 details,#ranking84 details{padding:12px 4px;border-bottom:1px solid #d9e6df}#album86{padding:16px;background:#f2f6f4;border-radius:12px}</style><style>#online.viewer-mode86[data-view86=live] #archive84,#online.viewer-mode86[data-view86=album] #archive84,#online.viewer-mode86:not([data-view86=live]) #liveBox,#online.viewer-mode86[data-view86=rank] #history84,#online.viewer-mode86[data-view86=history] #ranking84,#online.viewer-mode86[data-view86=history] #rank84{display:none!important}body.score-locked88 > .panel:not(#online){display:none!important}
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ソフトボール簡単スコア Ver.8.9 オーダー読み取り改善版</title><meta name="theme-color" content="#141414"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="ソフトスコア"><link rel="apple-touch-icon" sizes="180x180" href="./softball-icon-180.png"><link rel="icon" type="image/png" sizes="192x192" href="./softball-icon-192.png"><link rel="manifest" href="./softball-manifest.json"><style>:root{font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;color:#142b27;background:#f2f6f4}*{box-sizing:border-box}body{margin:0;padding:14px 12px 80px;max-width:750px;margin:auto}h1{font-size:21px;margin:7px 0}h2{font-size:17px;margin:0 0 10px}.panel{background:white;border-radius:15px;padding:14px;margin:12px 0;box-shadow:0 1px 6px #0001}button,input,select{font:inherit}button{border:0;border-radius:10px;padding:11px 12px;background:#e7efeb;color:#153b30;font-weight:650;cursor:pointer}button.primary{background:#146b4c;color:white}button.warn{background:#fff0e9;color:#9b3a17}button:disabled{opacity:.45}input,select{border:1px solid #ccd9d3;border-radius:8px;padding:9px;min-width:0;background:white}input[type=number]{width:70px}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row>*{flex-shrink:0}.grow{flex:1;min-width:90px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.grid button{min-height:48px}.muted{font-size:12px;color:#63746e}.score{width:100%;border-collapse:collapse;text-align:center;font-size:13px}.score th,.score td{padding:7px 3px;border-bottom:1px solid #e5ede8}.score th:first-child,.score td:first-child{text-align:left;white-space:nowrap}.pill{display:inline-block;padding:5px 10px;background:#dcefe4;border-radius:20px;font-weight:700}.diamond{position:relative;width:165px;height:160px;margin:5px auto 14px}.base{position:absolute;transform:rotate(45deg);width:44px;height:44px;border:2px solid #4e8e72;background:#fff;border-radius:5px}.base.on{background:#f2bc48}.base span{display:block;transform:rotate(-45deg);text-align:center;line-height:40px;font-size:12px}.b2{left:61px;top:5px}.b1{right:3px;top:60px}.b3{left:3px;top:60px}.home{position:absolute;left:68px;bottom:0;font-size:23px}.tabs{display:flex;gap:7px}.tabs button{flex:1}.active{background:#146b4c;color:white}table.roster{width:100%;border-collapse:collapse}.roster td{padding:4px 2px}.roster input{width:100%;padding:7px 4px;font-size:14px}.roster .num{width:44px}.roster .pos{width:45px}.notice{background:#fff8e8;border-radius:9px;padding:9px;font-size:12px;line-height:1.5}.hidden{display:none}.small{font-size:12px}.stat{overflow:auto}#photoPreview{max-width:100%;max-height:230px;object-fit:contain}.photoPick{display:inline-block;background:#e7efeb;color:#153b30;border-radius:10px;padding:11px 12px;font-weight:650;cursor:pointer}.photoPick input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}.photoPick:focus-within{outline:2px solid #146b4c}.avatar{width:46px;height:46px;object-fit:cover;border-radius:50%;border:2px solid #c9ddd2;vertical-align:middle}.avatar.small{width:30px;height:30px}.photoCell{display:flex;align-items:center;gap:5px}.photoCell input{max-width:100%}.photoHelp{font-size:12px;color:#526b60}.tempPanel{border:1px solid #d7e7db;padding:10px;border-radius:12px;margin-top:12px;background:#f7fbf8}.base{width:54px;height:54px}.base span{font-size:10px;line-height:15px;padding-top:4px;word-break:break-all}.b2{left:56px}.b1{right:0}.b3{left:0}[hidden]{display:none!important}#online{order:-1}</style><style id="team-proto-css">.teamBadge{background:#e8f3ee;border-radius:9px;padding:8px;margin:8px 0}.teamBox{border:1px solid #d9e6df;padding:10px;border-radius:10px;margin-top:9px}.teamBox input{max-width:100%}.teamBox button{margin:3px}.teamHelp{font-size:12px;color:#526b60;line-height:1.6}.teamDanger{background:#fff2e9;padding:9px;border-radius:9px;font-size:12px}</style><style>[hidden]{display:none!important}.viewerGrid86{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}.viewerGrid86 button{min-height:64px;font-size:16px;border-radius:12px}.viewerGrid86 button[aria-pressed=true]{outline:3px solid #147d65;outline-offset:2px}#liveScore{font-size:20px;font-weight:700;line-height:1.6;overflow-wrap:anywhere;background:#e8f3ee;padding:16px;border-radius:12px}#history84 details,#ranking84 details{padding:12px 4px;border-bottom:1px solid #d9e6df}#album86{padding:16px;background:#f2f6f4;border-radius:12px}</style><style>#online.viewer-mode86[data-view86=live] #archive84,#online.viewer-mode86[data-view86=album] #archive84,#online.viewer-mode86:not([data-view86=live]) #liveBox,#online.viewer-mode86[data-view86=rank] #history84,#online.viewer-mode86[data-view86=history] #ranking84,#online.viewer-mode86[data-view86=history] #rank84{display:none!important}body.score-locked88 > .panel:not(#online){display:none!important}
 .install88{background:#fff;border:1px solid #d6dfda;padding:10px 12px;border-radius:12px;margin:10px 0;font-size:14px}
 .install88 button{margin:4px 0}.save88{font-size:13px;margin:5px 0;color:#315b45}.save88[data-error="true"]{color:#a3281a;font-weight:700}
 #resumeState88{font-size:13px;line-height:1.5;color:#315b45;margin:6px 0}#resumeState88[data-warn="true"]{color:#975917}
-</style></head><body class="score-locked88"><h1>⚾ ソフトボール簡単スコア</h1><div class="muted">Ver.8.8 復帰・インストール改善版</div><div class="muted">1人で両チームを記録 · 1プレーごとに端末に自動保存</div>
+.ocr89Cards{display:grid;gap:10px}.ocr89Card{border:1px solid #bccac1;border-radius:12px;padding:10px;background:#fff}.ocr89Card .crop89{overflow:auto;background:#f5f5f5;border:1px solid #ddd;border-radius:8px;margin:7px 0}.ocr89Card .crop89 img{width:100%;max-width:none;display:block;cursor:zoom-in}.ocr89Card .crop89.zoom img{width:180%;cursor:zoom-out}.ocr89Fields{display:grid;grid-template-columns:minmax(100px,1fr) 76px 68px;gap:6px}.ocr89Fields label{font-size:12px;display:block}.ocr89Fields input{width:100%;margin-top:3px}.ocr89Card select{width:100%;margin:6px 0}.ocr89Warn{color:#9a5810;font-size:12px}.ocr89Note{font-size:12px;color:#315b45}.ocr89Cards [disabled]{opacity:.7}.ocr89Confirm{display:flex;gap:8px;align-items:center;padding:10px;background:#eef4ef;border-radius:8px}.ocr89Confirm input{width:20px;height:20px}.reserveCrop89{width:100%;max-width:100%;display:block;border:1px solid #ddd;border-radius:7px;margin:6px 0}
+</style></head><body class="score-locked88"><h1>⚾ ソフトボール簡単スコア</h1><div class="muted">Ver.8.9 オーダー読み取り改善版</div><div class="muted">1人で両チームを記録 · 1プレーごとに端末に自動保存</div>
 <div id="install88" class="install88" hidden><button class="primary" id="installButton88">📲 アプリをインストール</button><div id="installHelp88" hidden></div></div>
-<div id="localSave88" class="save88" role="status" aria-live="polite">試合データはこの端末に保存されます</div><div class="panel"><div class="row"><input id="team0" class="grow" aria-label="先攻チーム名" value="先攻チーム"><span>対</span><input id="team1" class="grow" aria-label="後攻チーム名" value="後攻チーム"></div><div class="row" style="margin-top:10px"><button onclick="newGame()" class="warn">新しい試合</button><button onclick="exportData()">記録を書き出す</button><label class="small">読み込み <input type="file" id="import" accept="application/json" style="width:155px"></label></div></div><div class="panel" id="online"><h2>🔒 チーム共有 Ver.8.8</h2><p class="notice">試験版：仮名でテストしてください。速報・試合履歴・個人成績は承認済みのチーム内で共有されます。顔写真は同意済みのもののみ共有してください。</p><div id="cloudStatus" role="status">接続準備中…</div><div id="resumeState88" role="status" aria-live="polite"></div><button id="reconnect88" type="button" hidden>接続・入力権を再確認</button><div id="loginBox"><div class="row"><input id="email" type="email" placeholder="メールアドレス" class="grow"><input id="password" type="password" placeholder="パスワード（6文字以上）" class="grow"></div><button id="signup">新規登録</button> <button id="login">ログイン</button></div><div id="cloudUser" hidden><p id="account"></p><button id="logout">ログアウト</button><div class="teamBox"><input id="cloudName" placeholder="新規チーム名"><button id="createTeam">チーム作成</button></div><div class="teamBox"><input id="cloudCode" placeholder="チームコード"><button id="openTeam">チームを開く</button><input id="applicant" placeholder="申請者名（仮名）"><button id="applyTeam">参加申請</button></div><p id="teamState"></p><div id="ownerBox" hidden><h2>参加申請・承認済み</h2><div id="members"></div></div><div id="editBox" hidden><p id="lockState"></p><button id="claim" disabled>入力を開始</button><button id="resume87" hidden>この端末で入力を再開</button><button id="release">入力を終了</button><button id="forceRelease" hidden>入力権を強制解除</button><p class="notice">入力は1端末ずつ。交代時は記録を書き出して次の担当端末に読み込んでください。速報だけでは試合記録は復元されません。</p><button id="publishScore">現在のスコアを配信</button><label><input type="checkbox" id="autoPublish"> スコア変更時に自動配信</label></div><nav id="viewer86" hidden aria-label="チームメニュー"><div class="viewerGrid86"><button data-view86="live">⚾ 試合速報</button><button data-view86="history">📅 試合履歴</button><button data-view86="rank">🏆 個人成績</button><button data-view86="album">📷 写真アルバム</button></div><p id="album86" hidden>写真アルバムは準備中です。</p></nav><section id="archive84" hidden><h2>試合履歴・年間個人成績</h2><div id="finish84" hidden><label>試合日 <input type="date" id="date84"></label><select id="kind84"><option>公式戦</option><option>練習試合</option></select><input id="event84" placeholder="大会名（任意）"><button id="save84" type="button">試合終了・保存</button><div id="saveStatus84" role="status" aria-live="polite"></div><button onclick="steal84()">盗塁を記録</button><label><input type="checkbox" id="consent84"> 保護者の同意済み顔写真を共有する</label></div><label>年度 <input id="year84" type="number" min="2000" max="2100"></label><select id="filter84"><option>全試合</option><option>公式戦</option><option>練習試合</option></select><select id="rank84"><option value="avg">打率</option><option value="sb">盗塁</option><option value="rbi">打点</option><option value="hr">ホームラン</option></select><div id="ranking84"></div><div id="history84"></div></section><div id="liveBox" hidden><h2>オンライン試合速報</h2><div id="liveScore"></div></div></div></div><div class="panel"><h2>試合スコア</h2><div id="score"></div><div class="row" style="margin-top:12px"><span id="phase" class="pill"></span><span id="outs"></span><button onclick="changeSide()">攻守交代</button><button onclick="undo()">↶ 取り消す</button></div></div><div class="panel"><div class="tabs"><button id="tab0" onclick="setTeam(0)">先攻の選手</button><button id="tab1" onclick="setTeam(1)">後攻の選手</button></div><h2 style="margin-top:14px">オーダー登録</h2><div class="notice">オーダー表の写真を選ぶと、自動で文字の読み取りを開始します。カメラ撮影も写真ライブラリからの選択もできます。読み取り結果は必ず確認・修正してから登録してください。初回は通信が必要です。手書き文字は正確に読めない場合があります。</div><div class="teamBox"><b>Gemini API 読み取り試験</b><p class="notice">Geminiは架空の選手名の画像だけで試験してください。画像はGoogleへ送信されます。実在する選手の情報を含む画像は端末内OCRを選択してください。サーバー混雑時は自動で最大2回再試行します。</p><label>方式 <select id="ocrMode852"><option value="gemini">Gemini AI（試験用）</option><option value="local">端末内OCR（画像送信なし）</option></select></label><div class="muted">AI接続：サーバー経由（ログイン・編集権限が必要）</div><label><input type="checkbox" id="fiction852"> 架空の選手情報のみの画像です</label></div><div class="row" style="margin:10px 0"><label class="photoPick">📷 オーダー表の写真を選択<input type="file" id="libraryPhoto" accept="image/*"></label><button id="ocrRetry871" type="button" onclick="startOrderOCR()">再読み取り</button><button id="localFallback871" type="button" onclick="startLocalFallback871()" hidden>端末内OCRで読み取る</button><button id="ocrCancel871" type="button" onclick="cancelOCR871()" hidden>中止</button><span class="muted" id="ocrStatus" role="status" aria-live="polite"></span><details><summary>写真の範囲調整（用紙の外枠）</summary><p class="muted">写真を正面から撮影してください。外枠の位置を百分率で調整し、再読み取りしてください。</p><div class="row">左<input id="left85" type="number" value="6" min="0" max="99" style="width:55px">上<input id="top85" type="number" value="5.3" step="0.1" style="width:55px">右<input id="right85" type="number" value="94" style="width:55px">下<input id="bottom85" type="number" value="97.3" step="0.1" style="width:55px"></div><button id="ocrRetryCrop871" type="button" onclick="startOrderOCR()">再読み取り</button></details></div><img id="photoPreview" class="hidden" alt="オーダー表の写真" >
+<div id="localSave88" class="save88" role="status" aria-live="polite">試合データはこの端末に保存されます</div><div class="panel"><div class="row"><input id="team0" class="grow" aria-label="先攻チーム名" value="先攻チーム"><span>対</span><input id="team1" class="grow" aria-label="後攻チーム名" value="後攻チーム"></div><div class="row" style="margin-top:10px"><button onclick="newGame()" class="warn">新しい試合</button><button onclick="exportData()">記録を書き出す</button><label class="small">読み込み <input type="file" id="import" accept="application/json" style="width:155px"></label></div></div><div class="panel" id="online"><h2>🔒 チーム共有 Ver.8.9</h2><p class="notice">試験版：仮名でテストしてください。速報・試合履歴・個人成績は承認済みのチーム内で共有されます。顔写真は同意済みのもののみ共有してください。</p><div id="cloudStatus" role="status">接続準備中…</div><div id="resumeState88" role="status" aria-live="polite"></div><button id="reconnect88" type="button" hidden>接続・入力権を再確認</button><div id="loginBox"><div class="row"><input id="email" type="email" placeholder="メールアドレス" class="grow"><input id="password" type="password" placeholder="パスワード（6文字以上）" class="grow"></div><button id="signup">新規登録</button> <button id="login">ログイン</button></div><div id="cloudUser" hidden><p id="account"></p><button id="logout">ログアウト</button><div class="teamBox"><input id="cloudName" placeholder="新規チーム名"><button id="createTeam">チーム作成</button></div><div class="teamBox"><input id="cloudCode" placeholder="チームコード"><button id="openTeam">チームを開く</button><input id="applicant" placeholder="申請者名（仮名）"><button id="applyTeam">参加申請</button></div><p id="teamState"></p><div id="ownerBox" hidden><h2>参加申請・承認済み</h2><div id="members"></div></div><div id="editBox" hidden><p id="lockState"></p><button id="claim" disabled>入力を開始</button><button id="resume87" hidden>この端末で入力を再開</button><button id="release">入力を終了</button><button id="forceRelease" hidden>入力権を強制解除</button><p class="notice">入力は1端末ずつ。交代時は記録を書き出して次の担当端末に読み込んでください。速報だけでは試合記録は復元されません。</p><button id="publishScore">現在のスコアを配信</button><label><input type="checkbox" id="autoPublish"> スコア変更時に自動配信</label></div><nav id="viewer86" hidden aria-label="チームメニュー"><div class="viewerGrid86"><button data-view86="live">⚾ 試合速報</button><button data-view86="history">📅 試合履歴</button><button data-view86="rank">🏆 個人成績</button><button data-view86="album">📷 写真アルバム</button></div><p id="album86" hidden>写真アルバムは準備中です。</p></nav><section id="archive84" hidden><h2>試合履歴・年間個人成績</h2><div id="finish84" hidden><label>試合日 <input type="date" id="date84"></label><select id="kind84"><option>公式戦</option><option>練習試合</option></select><input id="event84" placeholder="大会名（任意）"><button id="save84" type="button">試合終了・保存</button><div id="saveStatus84" role="status" aria-live="polite"></div><button onclick="steal84()">盗塁を記録</button><label><input type="checkbox" id="consent84"> 保護者の同意済み顔写真を共有する</label></div><label>年度 <input id="year84" type="number" min="2000" max="2100"></label><select id="filter84"><option>全試合</option><option>公式戦</option><option>練習試合</option></select><select id="rank84"><option value="avg">打率</option><option value="sb">盗塁</option><option value="rbi">打点</option><option value="hr">ホームラン</option></select><div id="ranking84"></div><div id="history84"></div></section><div id="liveBox" hidden><h2>オンライン試合速報</h2><div id="liveScore"></div></div></div></div><div class="panel"><h2>試合スコア</h2><div id="score"></div><div class="row" style="margin-top:12px"><span id="phase" class="pill"></span><span id="outs"></span><button onclick="changeSide()">攻守交代</button><button onclick="undo()">↶ 取り消す</button></div></div><div class="panel"><div class="tabs"><button id="tab0" onclick="setTeam(0)">先攻の選手</button><button id="tab1" onclick="setTeam(1)">後攻の選手</button></div><h2 style="margin-top:14px">オーダー登録</h2><div class="notice">写真から罫線を検出して1人ずつ切り分けます。先発9人の写真と認識結果を並べて確認できます。読めない欄は空欄にします。初回の文字認識モデル読み込みには通信が必要です。</div><div class="teamBox"><b>Gemini API 読み取り試験</b><p class="notice">Geminiは架空の選手名の画像だけで試験してください。画像はGoogleへ送信されます。実在する選手の情報を含む画像は端末内OCRを選択してください。サーバー混雑時は自動で最大2回再試行します。</p><label>方式 <select id="ocrMode852"><option value="local">端末内OCR（画像送信なし・推奨）</option><option value="gemini">Gemini AI（架空データ試験用）</option></select></label><div class="muted">AI接続：サーバー経由（ログイン・編集権限が必要）</div><label><input type="checkbox" id="fiction852"> 架空の選手情報のみの画像です</label></div><div class="row" style="margin:10px 0"><label class="photoPick">📷 オーダー表の写真を選択<input type="file" id="libraryPhoto" accept="image/*"></label><button id="ocrRetry871" type="button" onclick="startOrderOCR()">再読み取り</button><button id="splitOnly89" type="button" onclick="prepareOnly89()">写真を分割して手入力</button><button id="localFallback871" type="button" onclick="startLocalFallback871()" hidden>端末内OCRで読み取る</button><button id="ocrCancel871" type="button" onclick="cancelOCR871()" hidden>中止</button><span class="muted" id="ocrStatus" role="status" aria-live="polite"></span><details><summary>写真の範囲調整（用紙の外枠）</summary><p class="muted">通常は自動検出します。正面から撮影し、外枠が検出できない場合のみ下の範囲を設定してください。</p><label><input id="manualCrop89" type="checkbox"> 手動で用紙の外枠を指定する</label><div class="row">左<input id="left85" type="number" value="6" min="0" max="99" style="width:55px">上<input id="top85" type="number" value="5.3" step="0.1" style="width:55px">右<input id="right85" type="number" value="94" style="width:55px">下<input id="bottom85" type="number" value="97.3" step="0.1" style="width:55px"></div><button id="ocrRetryCrop871" type="button" onclick="startOrderOCR()">再読み取り</button></details></div><img id="photoPreview" class="hidden" alt="オーダー表の写真" >
 <div id="ocrReview" class="hidden" style="background:#f3f7f4;padding:12px;border-radius:12px;margin-bottom:12px">
 <b>写真の読み取り結果（参考）</b><p class="muted">手書き文字は誤認識が多いため、下の9人表で必ず確認してください。読み取り結果を見ながら選手を選べます。</p>
 <textarea id="ocrText" rows="6" style="width:100%;font:13px/1.5 monospace;border:1px solid #ccd9d3;border-radius:8px;padding:9px"></textarea>
@@ -12,9 +13,9 @@
 </div>
 <div class="panel" style="background:#f6faf8;border:1px solid #dce8e0;padding:10px;margin:10px 0">
 <b>⚾ オーダー確認・一括登録</b><p class="muted">登録済み選手を選ぶか、名前と背番号を入力。守備位置と打順は毎試合変更できます。登録すると選手名・背番号を次回用に保存します。</p>
-<div style="overflow-x:auto"><table class="roster" style="min-width:330px"><thead><tr><th>打順</th><th>選手を選ぶ</th><th>名前</th><th>背番</th><th>守備</th></tr></thead><tbody id="orderDraft"></tbody></table></div>
+<div id="ocrCards89" class="ocr89Cards" hidden></div><div id="orderDraftTable89" style="overflow-x:auto"><table class="roster" style="min-width:330px"><thead><tr><th>打順</th><th>選手を選ぶ</th><th>名前</th><th>背番</th><th>守備</th></tr></thead><tbody id="orderDraft"></tbody></table></div>
 <div class="row" style="margin-top:10px"><button class="primary" onclick="commitOrderDraft()">先発・控えを一括登録</button><button onclick="fillDraftFromCurrent()">現在のオーダーを表示</button></div>
-<details><summary>控え選手の確認・登録</summary><div id="reserve85"></div><button onclick="reserve85.push({name:'',number:''});drawReserve85()">＋控え選手</button><p class="muted">控えは別枠に保存します。先発打順には追加しません。</p></details><p id="draftStatus" class="muted" role="status"></p>
+<details id="reserveDetails89"><summary>控え選手の確認・登録</summary><div id="reserve85"></div><button onclick="reserve85.push({name:'',number:''});markUnconfirmed89();drawReserve85()">＋控え選手</button><p class="muted">控えは別枠に保存します。先発打順には追加しません。</p></details><p id="draftStatus" class="muted" role="status"></p>
 </div>
 <div style="overflow:auto"><table class="roster"><thead><tr><th>打順</th><th>選手名</th><th>背番</th><th>守備</th></tr></thead><tbody id="roster"></tbody></table></div><div id="savedRes854" class="muted"></div><div class="row" style="margin-top:8px"><button onclick="addPlayer()">＋ 選手を追加</button><span class="muted">打順は上から順番</span></div></div><div class="panel"><h2>自チームの顔写真</h2><p class="photoHelp">写真はこの端末のブラウザ内だけに保存。GitHubへアップロードされません。登録前に保護者の同意を確認してください。ブラウザのデータ削除で消える場合があります。</p><div class="row"><label>自チームは <select id="homeTeam" onchange="setHomeTeam(this.value)"><option value="0">先攻</option><option value="1">後攻</option></select></label><button onclick="exportPhotos()">写真をバックアップ</button><label class="small">写真を復元 <input type="file" id="photoImport" accept="application/json"></label></div><div id="photoRoster"></div></div><div class="panel"><h2>打席・走塁の記録</h2><div id="batter"></div><div id="temporary" class="tempPanel"></div><div class="diamond"><div id="base2" class="base b2"><span>二塁</span></div><div id="base1" class="base b1"><span>一塁</span></div><div id="base3" class="base b3"><span>三塁</span></div><div class="home">⌂</div></div><div class="muted" style="text-align:center;margin-bottom:10px">黄色＝走者あり。走者をタップすると盗塁・進塁メニューが開きます。</div><div id="runnerMenu843" class="hidden" style="padding:12px;background:#eef5ef;border-radius:12px;margin:8px 0"></div><div id="resultButtons" class="grid"></div><div id="advance" class="hidden"><h2 style="margin-top:15px">走者の進塁を指定</h2><div class="notice">各走者の行き先を選択。アウト・得点もここで確定します。打者走者も忘れずに設定してください。</div><div id="runnerFields"></div><div class="row" style="margin-top:12px"><button class="primary grow" onclick="commitPlay()">このプレーを記録</button><button onclick="cancelPlay()">キャンセル</button></div></div><div class="row" style="margin-top:12px"><button onclick="manualAdjust()">得点・アウトを手動調整</button></div></div><div class="panel"><h2>選手別打撃成績</h2><div class="stat" id="stats"></div><div class="muted">打率＝安打÷打数。打点はプレー記録時に手動指定できます。犠打・犠飛など細かな公式記録には未対応です。</div></div><script>
 const KEY='softball-score-v2';const HOME_KEY='softball-home-team-v7';let homeTeam=Number(localStorage.getItem(HOME_KEY)||0),photoUrls={},photoDB=null;function player(){return {name:'',number:'',pos:'',hr:0,sb:0,pa:0,ab:0,h:0,rbi:0,bb:0,k:0,r:0}}function fresh(){return {names:['先攻チーム','後攻チーム'],teams:[Array.from({length:9},player),Array.from({length:9},player)],runs:[[],[]],inning:1,half:0,outs:0,next:[0,0],bases:[null,null,null],history:[],plays:[]}}let s;try{s=JSON.parse(localStorage.getItem(KEY))||fresh()}catch(e){s=fresh()}let editing=0,pending=null;const $=id=>document.getElementById(id);const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function save(notify=true){
@@ -59,21 +60,22 @@ function loadOCRScript(){return new Promise((resolve,reject)=>{if(window.Tessera
 const ROSTER_KEY='softball-player-library-v72';
 let playerLibrary=[];try{playerLibrary=JSON.parse(localStorage.getItem(ROSTER_KEY)||'[]');if(!Array.isArray(playerLibrary))playerLibrary=[]}catch(e){playerLibrary=[]}
 let orderDraft=Array.from({length:9},()=>({name:'',number:'',pos:''}));
+let photoReview89=null,localJob89=null;
 function savePlayerLibrary(){try{localStorage.setItem(ROSTER_KEY,JSON.stringify(playerLibrary))}catch(e){alert('選手名簿を保存できませんでした。ブラウザの空き容量を確認してください')}}
-function draftCell(i,k,v){orderDraft[i][k]=v;if(k==='number'||k==='name')$('draftStatus').textContent='編集中：登録ボタンで反映します。'}
-function chooseLibraryPlayer(i,v){if(v==='')return;let p=playerLibrary[Number(v)];if(!p)return;orderDraft[i].name=p.name;orderDraft[i].number=p.number;drawDraft()}
-function drawDraft(){let opts='<option value="">選択…</option>'+playerLibrary.map((p,j)=>'<option value="'+j+'">'+esc(p.name)+' #'+esc(p.number)+'</option>').join('');$('orderDraft').innerHTML=orderDraft.map((p,i)=>'<tr><td>'+(i+1)+'</td><td><select aria-label="'+(i+1)+'番の登録選手" style="width:105px;max-width:105px" onchange="chooseLibraryPlayer('+i+',this.value)">'+opts+'</select></td><td><input aria-label="'+(i+1)+'番の選手名" style="min-width:88px;width:110px" value="'+esc(p.name)+'" oninput="draftCell('+i+',\'name\',this.value)"></td><td><input aria-label="背番号" style="width:54px" value="'+esc(p.number)+'" oninput="draftCell('+i+',\'number\',this.value)"></td><td><input aria-label="守備位置" style="width:48px" value="'+esc(p.pos)+'" oninput="draftCell('+i+',\'pos\',this.value)"></td></tr>').join('')}
-function fillDraftFromCurrent(){reserve85=JSON.parse(JSON.stringify(s.reserves?.[editing]||[]));drawReserve85();orderDraft=Array.from({length:9},(_,i)=>{let p=s.teams[editing][i]||{};return{name:String(p.name||''),number:String(p.number||''),pos:String(p.pos||'')}});drawDraft();$('draftStatus').textContent='現在選択中のチームのオーダーを表示しました。'}
-function commitOrderDraft(){if(s.plays.length)return alert("試合開始後はオーダーを上書きできません");let missing=orderDraft.map((p,i)=>!p.name.trim()?i+1:null).filter(Boolean);if(missing.length)return alert('選手名が未入力の打順：'+missing.join('、'));if(reserve85.some(p=>!p.name.trim()&&p.number.trim()))return alert('控え選手名を確認してください');if(!confirm('選択中のチームの先発9人と控えを登録しますか？'))return;snap();s.reserves=s.reserves||[[],[]];s.reserves[editing]=reserve85.filter(p=>p.name.trim()).map(p=>({name:p.name.trim(),number:p.number.trim()}));if(editing===homeTeam)for(const p of s.reserves[editing])if(!playerLibrary.some(q=>q.name===p.name&&String(q.number)===p.number))playerLibrary.push({...p});for(let i=0;i<9;i++){let p=orderDraft[i];Object.assign(s.teams[editing][i],{name:p.name.trim(),number:p.number.trim(),pos:p.pos.trim()});if(p.name.trim()&&!playerLibrary.some(q=>q.name===p.name.trim()&&q.number===p.number.trim()))playerLibrary.push({name:p.name.trim(),number:p.number.trim()})}savePlayerLibrary();save();loadPhotos().then(render);drawDraft();$('draftStatus').textContent='先発9人・控え'+s.reserves[editing].length+'人を登録しました。';alert($('draftStatus').textContent)}
+function draftCell(i,k,v){orderDraft[i][k]=v;markUnconfirmed89();if(k==='number'||k==='name')$('draftStatus').textContent='編集中：登録ボタンで反映します。'}
+function chooseLibraryPlayer(i,v){if(v==='')return;let p=playerLibrary[Number(v)];if(!p)return;orderDraft[i].name=p.name;orderDraft[i].number=p.number;markUnconfirmed89();drawDraft()}
+function drawDraft(){if(drawOcrCards89())return;let opts='<option value="">選択…</option>'+playerLibrary.map((p,j)=>'<option value="'+j+'">'+esc(p.name)+' #'+esc(p.number)+'</option>').join('');$('orderDraft').innerHTML=orderDraft.map((p,i)=>'<tr><td>'+(i+1)+'</td><td><select aria-label="'+(i+1)+'番の登録選手" style="width:105px;max-width:105px" onchange="chooseLibraryPlayer('+i+',this.value)">'+opts+'</select></td><td><input aria-label="'+(i+1)+'番の選手名" style="min-width:88px;width:110px" value="'+esc(p.name)+'" oninput="draftCell('+i+',\'name\',this.value)"></td><td><input aria-label="背番号" style="width:54px" value="'+esc(p.number)+'" oninput="draftCell('+i+',\'number\',this.value)"></td><td><input aria-label="守備位置" style="width:48px" value="'+esc(p.pos)+'" oninput="draftCell('+i+',\'pos\',this.value)"></td></tr>').join('')}
+function fillDraftFromCurrent(){if(localJob89){localJob89.cancelled=true;localJob89.abortWait?.();localJob89.worker?.terminate().catch(()=>{});}photoReview89=null;reserve85=JSON.parse(JSON.stringify(s.reserves?.[editing]||[]));drawReserve85();orderDraft=Array.from({length:9},(_,i)=>{let p=s.teams[editing][i]||{};return{name:String(p.name||''),number:String(p.number||''),pos:String(p.pos||'')}});drawDraft();$('draftStatus').textContent='現在選択中のチームのオーダーを表示しました。'}
+function commitOrderDraft(){if(ocrBusy85)return alert('読み取りが終了するか中止してから登録してください');if(photoReview89?.team===editing&&!photoReview89.confirmed)return alert('写真と名前・背番号・守備番号を照合し、確認チェックを入れてください');if(s.plays.length)return alert("試合開始後はオーダーを上書きできません");let missing=orderDraft.map((p,i)=>!p.name.trim()?i+1:null).filter(Boolean);if(missing.length)return alert('選手名が未入力の打順：'+missing.join('、'));if(reserve85.some((p,i)=>!p.name.trim()&&(p.number.trim()||photoReview89?.reserveImages?.[i])))return alert('控え選手名を確認するか、不要な行を削除してください');if(!confirm('選択中のチームの先発9人と控えを登録しますか？'))return;snap();s.reserves=s.reserves||[[],[]];s.reserves[editing]=reserve85.filter(p=>p.name.trim()).map(p=>({name:p.name.trim(),number:p.number.trim()}));if(editing===homeTeam)for(const p of s.reserves[editing])if(!playerLibrary.some(q=>q.name===p.name&&String(q.number)===p.number))playerLibrary.push({...p});for(let i=0;i<9;i++){let p=orderDraft[i];Object.assign(s.teams[editing][i],{name:p.name.trim(),number:p.number.trim(),pos:p.pos.trim()});if(p.name.trim()&&!playerLibrary.some(q=>q.name===p.name.trim()&&q.number===p.number.trim()))playerLibrary.push({name:p.name.trim(),number:p.number.trim()})}if(editing===homeTeam)saveHomeRoster89([...orderDraft,...reserve85]);savePlayerLibrary();save();loadPhotos().then(render);drawDraft();$('draftStatus').textContent='先発9人・控え'+s.reserves[editing].length+'人を登録しました。';alert($('draftStatus').textContent)}
 function prefillOrderFromOCR(){let lines=$('ocrText').value.split(/\r?\n/),found=0;for(let line of lines){let m=line.trim().match(/^([1-9])[\s|,，、]+([1-9])[\s|,，、]+(.+?)[\s|,，、]+(\d{1,3})$/);if(!m)continue;let i=Number(m[1])-1;orderDraft[i]={pos:m[2],name:m[3].trim(),number:m[4]};found++}drawDraft();$('draftStatus').textContent=found?found+'人を仮入力しました。必ず確認・修正してください。':'自動で整理できる行はありませんでした。登録済み選手を選んでください。'}
 let ocrBusy85=false, reserve85=[], activeOCR871=null;
 function setOCRBusy871(busy,cloud=false){
  ocrBusy85=busy;
- for(const id of ['libraryPhoto','ocrRetry871','ocrRetryCrop871','localFallback871'])$(id).disabled=busy;
- $('ocrCancel871').hidden=!(busy&&cloud);
+ for(const id of ['libraryPhoto','ocrRetry871','ocrRetryCrop871','localFallback871','splitOnly89'])$(id).disabled=busy;
+ $('ocrCancel871').hidden=!busy;
  if(busy)$('localFallback871').hidden=true;
 }
-function cancelOCR871(){if(activeOCR871)activeOCR871.abort();}
+function cancelOCR871(){if(activeOCR871)activeOCR871.abort();if(localJob89){localJob89.cancelled=true;localJob89.abortWait?.();$('ocrStatus').textContent='中止中…';localJob89.worker?.terminate().catch(()=>{});}}
 function startLocalFallback871(){if(ocrBusy85)return;$('ocrMode852').value='local';startOrderOCR();}
 function ocrDelay871(ms,signal){
  return new Promise((resolve,reject)=>{
@@ -110,12 +112,172 @@ async function fetchGemini871(data,token,signal,status,check,wait=ocrDelay871){
  throw Error('AI読み取りを再試行してください');
 }
 
-function drawReserve85(){ $('reserve85').innerHTML=reserve85.map((p,i)=>'<div class="row"><input aria-label="控え選手名" placeholder="控え選手名" value="'+esc(p.name)+'" oninput="reserve85['+i+'].name=this.value"><input aria-label="控え背番号" placeholder="背番" style="width:65px" value="'+esc(p.number)+'" oninput="reserve85['+i+'].number=this.value"></div>').join(''); }
+/* Local form geometry only. No image or roster data is transmitted. */
+(function(root){
+ const median=a=>{let s=[...a].sort((x,y)=>x-y);return s[Math.floor(s.length/2)]||0};
+ function peaks(scores,limit,join=1){
+  const out=[];let start=-1,last=-1;
+  const close=()=>{if(start<0)return;let sum=0,weight=0,peak=0;for(let i=start;i<=last;i++){let w=Math.max(0,scores[i]-limit*.5);sum+=i*w;weight+=w;peak=Math.max(peak,scores[i]);}out.push({p:weight?sum/weight:(start+last)/2,v:peak,start,end:last});start=last=-1;};
+  for(let i=0;i<scores.length;i++)if(scores[i]>=limit){if(start>=0&&i-last>join+1)close();if(start<0)start=i;last=i;}close();return out;
+ }
+ function project(gray,w,h,x0,y0,x1,y1,axis,threshold){
+  const a=new Float64Array(axis==='x'?w:h);
+  x0=Math.max(0,Math.round(x0));x1=Math.min(w,Math.round(x1));y0=Math.max(0,Math.round(y0));y1=Math.min(h,Math.round(y1));
+  for(let y=y0;y<y1;y++)for(let x=x0;x<x1;x++)if(gray[y*w+x]<threshold)a[axis==='x'?x:y]++;
+  return a;
+ }
+ function selectRun(lines,n,minStep,maxStep,minY=-Infinity,maxY=Infinity,maxStart=Infinity){
+  let best=null;const candidates=lines.filter(o=>o.p>=minY&&o.p<=maxY);
+  for(let i=0;i<candidates.length;i++)for(let j=i+1;j<candidates.length;j++){
+   let first=candidates[i].p,last=candidates[j].p,step=(last-first)/n;if(first>maxStart||step<minStep||step>maxStep)continue;
+   let count=0,err=0,found=[],strength=0;
+   for(let k=0;k<=n;k++){
+    let target=first+k*step,near=null;for(const p of candidates){const distance=Math.abs(p.p-target);if(distance<=step*.23&&(!near||distance<Math.abs(near.p-target)))near=p;}
+    if(near){count++;err+=Math.abs(near.p-target)/step;strength+=near.v;found.push(near.p);}else{err+=.3;found.push(target);}
+   }
+   // Require every outside edge, and nearly every horizontal rule. No guessing if the layout is uncertain.
+   if(count< n-1)continue;
+   let score=count*3-err*3+Math.min(1,strength/(count*2000));
+   if(!best||score>best.score)best={lines:found,count,step,score};
+  }
+  return best;
+ }
+ function colEdges(gray,w,h,left,right,top,bottom,ratios){
+  let width=right-left,height=bottom-top,score=project(gray,w,h,left,top,right+1,bottom,'x',222);
+  let all=peaks(score,height*.53,2),result=[left],count=0;
+  for(const ratio of ratios.slice(1,-1)){
+   let target=left+ratio*width,range=Math.min(width*.048,24*w/873),best=null;
+   for(const o of all){let d=Math.abs(o.p-target);if(d<=range&&(!best||o.v/height-d/range*.35>best.score))best={p:o.p,score:o.v/height-d/range*.35};}
+   if(best){count++;result.push(best.p);}else result.push(target);
+  }
+  result.push(right);return {cols:result,count};
+ }
+ function detect(gray,w,h){
+  if(w<180||h<220)return null;
+  // Try contrasting thresholds; broad empty margins no longer affect the coordinates.
+  let best=null;
+  for(const threshold of [196,211,224]){
+   let vertical=project(gray,w,h,0,0,w,h,'x',threshold),p=peaks(vertical,h*.30,2).sort((a,b)=>b.v-a.v).slice(0,12);
+   for(let i=0;i<p.length;i++)for(let j=i+1;j<p.length;j++){
+    let left=Math.min(p[i].p,p[j].p),right=Math.max(p[i].p,p[j].p),width=right-left;
+    if(width<w*.27||width>h*.95)continue;
+    // Combined strength of the two continuous outside borders.
+    let border=Math.min(p[i].v,p[j].v);
+    if(border<Math.max(h*.27,width*.68))continue;
+    let interior=project(gray,w,h,left+width*.017,0,right-width*.017,h,'y',222);
+    const rows=peaks(interior,width*.45,2);
+    if(rows.length<12||rows.length>100)continue;
+    const run=selectRun(rows,12,width*.069,width*.128);
+    if(!run)continue;
+    let y=run.lines,starter=colEdges(gray,w,h,left,right,y[0],y[12],[0,.10,.20,.30,.86,1]);
+    if(starter.count<3)continue;
+    const start=y[0],end=y[12];
+    const reserve=selectRun(rows,8,width*.060,width*.112,end+run.step*.35,Math.min(h-1,end+width*1.18),end+run.step*1.4);
+    const reserveCols=reserve?colEdges(gray,w,h,left,right,reserve.lines[0],reserve.lines[8],[0,.066,.435,.53,.904,1]):null;
+    // Inner columns may be long, but outer borders continue through the lower reserve section.
+    let score=run.score+starter.count*4+border/h*12+width/w*3+(reserve&&reserveCols?.count>=3?6:0);
+    if(!best||score>best.score){
+     const lastBefore=rows.filter(o=>o.p<start-run.step*1.5&&o.p>start-run.step*3.5).sort((a,b)=>Math.abs(a.p-(start-run.step*2.6))-Math.abs(b.p-(start-run.step*2.6)))[0];
+     const lastAfter=rows.filter(o=>o.p>end&&o.p<(reserve?.lines[8]??end)+run.step*1.8).at(-1);
+     best={score,starter:{rows:y,cols:starter.cols},reserve:reserve&&reserveCols?.count>=3?{rows:reserve.lines,cols:reserveCols.cols}:null,bounds:[left,lastBefore?.p??Math.max(0,start-run.step*2.6),right,lastAfter?.p??Math.min(h-1,(reserve?.lines[8]??end)+run.step)]};
+    }
+   }
+  }
+  if(!best)return null;
+  return best;
+ }
+ function manual(w,h,b){
+  const [l,t,r,bot]=b,ww=r-l,hh=bot-t;if(ww<w*.15||hh<h*.25)return null;
+  const xs=ratios=>ratios.map(v=>l+ww*v),ys=(start,step,n)=>Array.from({length:n+1},(_,i)=>t+hh*(start+i*step));
+  return {bounds:b,starter:{cols:xs([0,.10,.20,.30,.86,1]),rows:ys(.113,.0430,12)},reserve:{cols:xs([0,.066,.435,.53,.904,1]),rows:ys(.666,.0372,8)}};
+ }
+ function cell(grid,row,a,b=a+1){let x1=grid.cols[a],x2=grid.cols[b],y1=grid.rows[row],y2=grid.rows[row+1];let px=Math.max(1.5,(x2-x1)*.025),py=Math.max(1.5,(y2-y1)*.047);return [x1+px,y1+py,x2-px,y2-py];}
+ function rowRect(grid,row){return [grid.cols[1],grid.rows[row],grid.cols.at(-1),grid.rows[row+1]]}
+ const api={detect,manual,cell,rowRect,selectRun,peaks};
+ if(typeof module==='object'&&module.exports)module.exports=api;else root.ScoreGrid89=api;
+})(typeof self!=='undefined'?self:this);
+
+function markUnconfirmed89(){if(photoReview89){photoReview89.confirmed=false;if($('reviewConfirm89'))$('reviewConfirm89').checked=false;}}
+function normalizeName89(value){return String(value??'').normalize('NFKC').replace(/[\s　]/g,'').trim();}
+function normalizeNumber89(value){let n=String(value??'').normalize('NFKC').trim();return /^\d{1,3}$/.test(n)?String(Number(n)):''}
+function homeRoster89(){
+ if(editing!==homeTeam)return [];
+ let key='softball-home-roster-v89:'+(window.scoreTeamKey89?.()||'local'),stored=[];
+ try{stored=JSON.parse(localStorage.getItem(key)||'[]');if(!Array.isArray(stored))stored=[];}catch(e){}
+ const map=new Map();for(const p of [...stored,...(s.teams[homeTeam]||[]),...(s.reserves?.[homeTeam]||[])]){
+  if(p?.name?.trim()&&normalizeNumber89(p.number)!=='')map.set(normalizeName89(p.name)+'|'+normalizeNumber89(p.number),{name:String(p.name),number:String(p.number)});
+ }return [...map.values()];
+}
+function saveHomeRoster89(players){
+ if(editing!==homeTeam)return;const map=new Map(homeRoster89().map(p=>[normalizeName89(p.name)+'|'+normalizeNumber89(p.number),p]));
+ for(const p of players)if(p.name?.trim()&&normalizeNumber89(p.number)!=='')map.set(normalizeName89(p.name)+'|'+normalizeNumber89(p.number),{name:p.name.trim(),number:String(p.number)});
+ try{localStorage.setItem('softball-home-roster-v89:'+(window.scoreTeamKey89?.()||'local'),JSON.stringify([...map.values()].slice(-250)))}catch(e){}
+}
+function applyRosterCandidate89(i){
+ const p=photoReview89?.suggestions?.[i];if(!p||ocrBusy85)return;
+ orderDraft[i].name=p.name;orderDraft[i].number=p.number;markUnconfirmed89();drawDraft();
+}
+function applyNameCandidate89(i){
+ const p=photoReview89?.names?.[i];if(!p||ocrBusy85)return;
+ orderDraft[i].name=p;markUnconfirmed89();drawDraft();
+}
+function drawOcrCards89(){
+ const cards=$('ocrCards89'),table=$('orderDraftTable89'),review=photoReview89?.team===editing?photoReview89:null;
+ cards.hidden=!review;table.hidden=!!review;
+ if(!review){cards.innerHTML='';return false;}
+ const disabled=ocrBusy85?' disabled':'',opts='<option value="">名簿から選ぶ</option>'+playerLibrary.map((p,j)=>'<option value="'+j+'">'+esc(p.name)+' #'+esc(p.number)+'</option>').join('');
+ cards.innerHTML='<p class="ocr89Note">'+(review.manual?'手動指定の位置を使用。写真の分割が正しいか確認してください。':'用紙の罫線を検出しました。行ごとの写真をタップすると拡大できます。')+'</p>'+orderDraft.map((p,i)=>{
+  let suggestion=review.suggestions?.[i],name=review.names?.[i],notes=review.notes?.[i]||[];
+  return '<div class="ocr89Card"><div class="row"><b>'+ (i+1)+'番</b><span class="ocr89Warn">'+esc(notes.length?notes.join('・'):'写真と照合してください')+'</span></div>'+
+  (review.images?.[i]?'<div class="crop89" onclick="this.classList.toggle(\'zoom\')"><img alt="'+(i+1)+'番の元の写真" src="'+review.images[i]+'"></div>':'')+
+  '<div class="ocr89Fields"><label>選手名<input aria-label="'+(i+1)+'番の選手名" value="'+esc(p.name)+'" oninput="draftCell('+i+',\'name\',this.value)"'+disabled+'></label><label>背番号<input inputmode="numeric" aria-label="'+(i+1)+'番の背番号" value="'+esc(p.number)+'" oninput="draftCell('+i+',\'number\',this.value)"'+disabled+'></label><label>守備<input inputmode="numeric" aria-label="'+(i+1)+'番の守備" value="'+esc(p.pos)+'" oninput="draftCell('+i+',\'pos\',this.value)"'+disabled+'></label></div>'+
+  (suggestion&&!p.name?'<button type="button" onclick="applyRosterCandidate89('+i+')"'+disabled+'>名簿候補：'+esc(suggestion.name)+' #'+esc(suggestion.number)+'</button>':'')+
+  (name&&!p.name?'<button type="button" onclick="applyNameCandidate89('+i+')"'+disabled+'>文字候補：'+esc(name)+'</button>':'')+
+  '<select aria-label="'+(i+1)+'番の登録選手" onchange="chooseLibraryPlayer('+i+',this.value)"'+disabled+'>'+opts+'</select></div>';
+ }).join('')+'<label class="ocr89Confirm"><input type="checkbox" id="reviewConfirm89" '+(review.confirmed?'checked':'')+disabled+' onchange="photoReview89.confirmed=this.checked">写真と先発・控えの入力内容を照合しました</label>';
+ return true;
+}
+function quantile89(data,q){let n=0,h=new Uint32Array(256);for(const v of data)h[v]++;for(let i=0;i<256;i++){n+=h[i];if(n>=data.length*q)return i}return 255;}
+function cropCanvas89(bitmap,rect,scaleX,scaleY,maxWidth=1000,minHeight=0){
+ let [x,y,r,b]=rect,sw=Math.max(1,(r-x)*scaleX),sh=Math.max(1,(b-y)*scaleY),factor=Math.min(maxWidth/sw,Math.max(1,minHeight/sh)),c=document.createElement('canvas');
+ c.width=Math.max(1,Math.round(sw*factor));c.height=Math.max(1,Math.round(sh*factor));let ctx=c.getContext('2d',{willReadFrequently:true});ctx.fillStyle='white';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(bitmap.source,x*scaleX,y*scaleY,sw,sh,0,0,c.width,c.height);return c;
+}
+function grayscale89(canvas){
+ let a=canvas.getContext('2d',{willReadFrequently:true}).getImageData(0,0,canvas.width,canvas.height).data,out=new Uint8Array(canvas.width*canvas.height);
+ for(let i=0,j=0;i<a.length;i+=4,j++)out[j]=Math.round(.299*a[i]+.587*a[i+1]+.114*a[i+2]);return out;
+}
+function occupied89(c){
+ let full=grayscale89(c),mx=Math.max(1,Math.ceil(c.width*.055)),my=Math.max(1,Math.ceil(c.height*.12)),g=[];for(let y=my;y<c.height-my;y++)for(let x=mx;x<c.width-mx;x++)g.push(full[y*c.width+x]);if(!g.length)return false;let paper=quantile89(g,.9),dark=quantile89(g,.07),gap=paper-dark;if(gap<25)return false;
+ let cutoff=paper-Math.max(28,gap*.38),count=0;for(let v of g)if(v<cutoff)count++;return count>g.length*.025;
+}
+function ocrCanvas89(bitmap,rect,sx,sy,binary=false){
+ let raw=cropCanvas89(bitmap,rect,sx,sy,1300,205),g=grayscale89(raw),paper=quantile89(g,.90),low=quantile89(g,.05),gap=Math.max(24,paper-low),c=document.createElement('canvas'),pad=17;
+ c.width=raw.width+pad*2;c.height=raw.height+pad*2;
+ let ctx=c.getContext('2d');ctx.fillStyle='white';ctx.fillRect(0,0,c.width,c.height);
+ let data=ctx.createImageData(raw.width,raw.height);
+ for(let i=0,j=0;i<g.length;i++,j+=4){let v=binary?(g[i]<paper-gap*.55?0:255):Math.max(0,Math.min(255,(g[i]-low)*255/gap));data.data[j]=data.data[j+1]=data.data[j+2]=v;data.data[j+3]=255;}
+ ctx.putImageData(data,pad,pad);return c;
+}
+function validJapaneseName89(text){return /^[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}々〆〇ー・･\s]{2,30}$/u.test(text)&&normalizeName89(text).length>=2;}
+function plausibleNumber89(s,pos){s=String(s||'').normalize('NFKC').replace(/\s/g,'');return (pos?/^[1-9]$/:/^\d{1,3}$/).test(s)?s:'';}
+function combineDigits89(a,b,pos){
+ let va=plausibleNumber89(a?.text,pos),vb=plausibleNumber89(b?.text,pos),ca=Number(a?.confidence)||0,cb=Number(b?.confidence)||0;
+ if(va&&va===vb&&Math.max(ca,cb)>=36)return {value:va,uncertain:Math.min(ca,cb)<60};
+ if(va&&!vb&&ca>=80)return {value:va,uncertain:true};
+ if(vb&&!va&&cb>=80)return {value:vb,uncertain:true};
+ return {value:'',uncertain:true};
+}
+
+function removeReserve89(i){if(ocrBusy85)return;reserve85.splice(i,1);if(photoReview89?.reserveImages)photoReview89.reserveImages.splice(i,1);markUnconfirmed89();drawReserve85();}
+function drawReserve85(){
+ let review=photoReview89?.team===editing?photoReview89:null;
+ $('reserve85').innerHTML=reserve85.map((p,i)=>'<div class="ocr89Card" style="margin:6px 0">'+(review?.reserveImages?.[i]?'<img class="reserveCrop89" alt="控え選手のオーダー写真" src="'+review.reserveImages[i]+'">':'')+'<div class="row"><input aria-label="控え選手名" placeholder="控え選手名" value="'+esc(p.name)+'" oninput="reserve85['+i+'].name=this.value;markUnconfirmed89()" '+(ocrBusy85?'disabled':'')+'><input aria-label="控え背番号" placeholder="背番" inputmode="numeric" style="width:65px" value="'+esc(p.number)+'" oninput="reserve85['+i+'].number=this.value;markUnconfirmed89()" '+(ocrBusy85?'disabled':'')+'><button type="button" onclick="removeReserve89('+i+')" '+(ocrBusy85?'disabled':'')+'>削除</button></div></div>').join('');
+}
 async function recognizeOrder(){
  if($('ocrMode852').value==='local')return recognizeOrderLocal();
  if(ocrBusy85){$('ocrStatus').textContent='読み取り処理中です。お待ちください。';return;}const f=selectedOrderPhoto,team=editing,status=$('ocrStatus');
  if(!f)throw Error('写真を選択してください');if(!window.getOcrToken)throw Error('ログイン準備中です');if(!$('fiction852').checked)throw Error('架空の選手情報のみの画像であることを確認してください');
- setOCRBusy871(true,true);status.textContent='Geminiで解析中…';let bitmap;let timer;let timedOut=false;const controller=new AbortController();activeOCR871=controller;
+ photoReview89=null;drawDraft();setOCRBusy871(true,true);status.textContent='Geminiで解析中…';let bitmap;let timer;let timedOut=false;const controller=new AbortController();activeOCR871=controller;
  try{status.textContent='画像を準備中…';bitmap=await decodePhoto87(f);const c=document.createElement('canvas'),scale=Math.min(1,2000/Math.max(bitmap.width,bitmap.height));c.width=Math.max(1,Math.round(bitmap.width*scale));c.height=Math.max(1,Math.round(bitmap.height*scale));c.getContext('2d').drawImage(bitmap.source,0,0,c.width,c.height);const data=c.toDataURL('image/jpeg',0.92).split(',')[1];
  const check=()=>{if(editing!==team||selectedOrderPhoto!==f||$('ocrMode852').value!=='gemini'||!$('fiction852').checked)throw Error('チーム、写真、読み取り方式または確認項目が変更されました。再読み取りしてください。');};
  check();if(controller.signal.aborted)throw new DOMException('中止','AbortError');
@@ -127,21 +289,103 @@ async function recognizeOrder(){
  }catch(e){status.textContent=e.name==='AbortError'?(timedOut?'読み取り失敗：60秒で通信がタイムアウトしました。':'AI読み取りを中止しました。'):'読み取り失敗：'+String(e.message||e).replace(/AIza[\w-]+/g,'[非表示]');$('localFallback871').hidden=false;}finally{clearTimeout(timer);activeOCR871=null;if(bitmap)bitmap.close();setOCRBusy871(false);}
 }
 
-async function recognizeOrderLocal(){
- if(ocrBusy85)return;let f=selectedOrderPhoto;if(!f)return alert('写真を選択してください');let team=editing,status=$('ocrStatus'),w=null,bitmap=null;setOCRBusy871(true);
- try{status.textContent='端末内OCRを準備中…';await loadOCRScript();bitmap=await decodePhoto87(f);let canvas=document.createElement('canvas'),ctx=canvas.getContext('2d',{willReadFrequently:true});
- // Coordinates relative to the supplied form's outer border, with adjustable crop.
- let bounds=['left85','top85','right85','bottom85'].map(id=>Number($(id).value)/100);let [l,t,r,b]=bounds;if(!(l>=0&&t>=0&&r<=1&&b<=1&&r-l>.2&&b-t>.2))throw Error('画像範囲を確認してください');
- let crop=(x,y,x2,y2)=>{let sx=(l+x*(r-l))*bitmap.width,sy=(t+y*(b-t))*bitmap.height,sw=(x2-x)*(r-l)*bitmap.width,sh=(y2-y)*(b-t)*bitmap.height;canvas.height=120;canvas.width=Math.max(40,Math.round(sw/sh*120));ctx.fillStyle='white';ctx.fillRect(0,0,canvas.width,120);ctx.drawImage(bitmap.source,sx,sy,sw,sh,0,0,canvas.width,120);let d=ctx.getImageData(0,0,canvas.width,120);for(let i=0;i<d.data.length;i+=4){let v=.299*d.data[i]+.587*d.data[i+1]+.114*d.data[i+2];v=Math.max(0,Math.min(255,(v-145)*1.6+145));d.data[i]=d.data[i+1]=d.data[i+2]=v;}ctx.putImageData(d,0,0);return canvas;};
- status.textContent='認識モデルを準備中…';w=await Tesseract.createWorker('jpn+eng',1);let read=async(x,y,x2,y2,digits=false)=>{await w.setParameters({tessedit_pageseg_mode:'7',tessedit_char_whitelist:digits?'0123456789':''});let z=(await w.recognize(crop(x,y,x2,y2))).data;return (z.text||'').trim().replace(/\s+/g,'');};
- let rows=[],res=[], normX=x=>(x-48)/734,normY=y=>(y-96)/1665;let cell=(x,y,x2,y2,d)=>read(normX(x),normY(y),normX(x2),normY(y2),d);let roster=[...s.teams[homeTeam],...playerLibrary.filter(p=>s.teams[homeTeam].some(q=>q.name===p.name&&String(q.number)===String(p.number)))];
- for(let i=0;i<9;i++){status.textContent='先発 '+(i+1)+'/9 読み取り中…';let y=282+i*71.7;let pos=await cell(126,y+5,185,y+65,true),number=await cell(687,y+5,773,y+65,true);if(!/^[1-9]$/.test(pos))pos='';if(!/^\d{1,3}$/.test(number))number='';let matches=[...new Set(roster.filter(p=>number&&String(p.number)===number&&p.name).map(p=>p.name))];let name=team===homeTeam&&matches.length===1?matches[0]:await cell(270,y+5,674,y+65,false);rows.push({name,number,pos});}
- for(let col=0;col<2;col++)for(let i=0;i<8;i++){status.textContent='控え '+(col*8+i+1)+'/16 読み取り中…';let y=1207+i*61.5,x=col?440:100,xe=col?708:365,ne=col?775:436;let number=await cell(xe+4,y+4,ne-4,y+56,true),name=await cell(x+5,y+4,xe-5,y+56,false);if(name||number)res.push({name,number:/^\d{1,3}$/.test(number)?number:''});}
- if(editing!==team||selectedOrderPhoto!==f)throw Error('読み取り中にチームまたは写真が変更されました。再実行してください');orderDraft=rows;reserve85=res;drawDraft();drawReserve85();$('orderDraft').querySelectorAll('input').forEach(el=>el.style.background='#fff4c2');$('ocrText').value=rows.map((p,i)=>[i+1,p.pos,p.name,p.number].join(' ')).join('\n');$('ocrReview').classList.remove('hidden');status.textContent='読み取り完了。黄色の欄はすべて原本と照合してください。';$('draftStatus').textContent='先発9人を仮入力しました。控えは別欄で確認できます。';
- }catch(e){status.textContent='読み取り失敗：'+(e.message||e); }finally{if(w)await w.terminate().catch(()=>{});if(bitmap)bitmap.close();setOCRBusy871(false);}}
+function waitLocal89(promise,job,ms,late){
+ return new Promise((resolve,reject)=>{
+  let ended=false;const end=(error,value)=>{if(ended){if(value&&late)late(value);return;}ended=true;clearTimeout(timer);job.abortWait=null;if(error)reject(error);else resolve(value);};
+  const timer=setTimeout(()=>end(Error('読み取りの待ち時間を超えました')),ms);
+  job.abortWait=()=>end(new DOMException('中止','AbortError'));
+  Promise.resolve(promise).then(v=>end(null,v),e=>end(e));
+  if(job.cancelled)job.abortWait?.();
+ });
+}
+async function prepareOnly89(){if(ocrBusy85)return; $('ocrMode852').value='local';await recognizeOrderLocal(true);}
+async function recognizeOrderLocal(splitOnly=false){
+ if(ocrBusy85)return;const f=selectedOrderPhoto;if(!f)return alert('写真を選択してください');
+ const team=editing,status=$('ocrStatus'),job={cancelled:false,worker:null};localJob89=job;
+ let bitmap=null,w=null,grid=null;
+ setOCRBusy871(true);status.textContent='用紙の罫線を検出しています…';
+ const check=()=>{if(job.cancelled)throw new DOMException('中止','AbortError');if(editing!==team||selectedOrderPhoto!==f)throw Error('写真またはチームが変更されました');if(!window.scoreWriteAllowed88?.())throw Error('入力権を確認してください');};
+ try{
+  check();bitmap=await decodePhoto87(f);check();
+  let factor=Math.min(1,1600/Math.max(bitmap.width,bitmap.height)),a=document.createElement('canvas');
+  a.width=Math.max(1,Math.round(bitmap.width*factor));a.height=Math.max(1,Math.round(bitmap.height*factor));
+  a.getContext('2d',{willReadFrequently:true}).drawImage(bitmap.source,0,0,a.width,a.height);
+  let sx=bitmap.width/a.width,sy=bitmap.height/a.height,manual=$('manualCrop89').checked;
+  if(manual){
+   const b=['left85','top85','right85','bottom85'].map((id,i)=>Number($(id).value)/100*(i%2?a.height:a.width));
+   if(b.some(x=>!Number.isFinite(x))||b[0]<0||b[1]<0||b[2]>a.width||b[3]>a.height||b[2]<=b[0]||b[3]<=b[1])throw Error('用紙の外枠を確認してください');
+   grid=ScoreGrid89.manual(a.width,a.height,b);
+  }else{
+   grid=ScoreGrid89.detect(grayscale89(a),a.width,a.height);
+   if(grid)for(const [i,id] of ['left85','top85','right85','bottom85'].entries())$(id).value=(grid.bounds[i]/(i%2?a.height:a.width)*100).toFixed(1);
+  }
+  if(!grid)throw Error('罫線を検出できませんでした。用紙全体を正面から撮り直すか「写真の範囲調整」で外枠を指定してください');
+  check();
+  const review={team,manual,images:[],reserveImages:[],suggestions:[],names:[],notes:[],confirmed:false};
+  let reserveCells=[];
+  for(let i=0;i<9;i++)review.images.push(cropCanvas89(bitmap,ScoreGrid89.rowRect(grid.starter,i),sx,sy,1100,90).toDataURL('image/jpeg',.92));
+  if(grid.reserve)for(let col=0;col<2;col++)for(let row=0;row<8;row++){
+   let nameCol=col===0?1:3,numberCol=nameCol+1,n=ScoreGrid89.cell(grid.reserve,row,nameCol),num=ScoreGrid89.cell(grid.reserve,row,numberCol);
+   if(!occupied89(cropCanvas89(bitmap,n,sx,sy,350))&&!occupied89(cropCanvas89(bitmap,num,sx,sy,250)))continue;
+   reserveCells.push({name:n,number:num});
+   review.reserveImages.push(cropCanvas89(bitmap,[grid.reserve.cols[nameCol],grid.reserve.rows[row],grid.reserve.cols[numberCol+1],grid.reserve.rows[row+1]],sx,sy,1000,90).toDataURL('image/jpeg',.92));
+  }
+  photoReview89=review;orderDraft=Array.from({length:9},()=>({name:'',number:'',pos:''}));reserve85=reserveCells.map(()=>({name:'',number:''}));
+  $('ocrReview').classList.add('hidden');
+  drawDraft();drawReserve85();$('reserveDetails89').open=reserveCells.length>0;
+  if(splitOnly){status.textContent='写真を分割しました。画像を見ながら入力してください。'+(!grid.reserve?'控え欄は手動登録してください。':'');return;}
+  status.textContent='先発9行を切り分けました。端末内の認識モデルを準備中…';
+  await waitLocal89(loadOCRScript(),job,25000);check();
+  w=await waitLocal89(Tesseract.createWorker('jpn+eng',1,{logger:m=>{if(!job.cancelled&&m.status==='downloading traineddata')status.textContent='認識モデルをダウンロード中…';}}),job,60000,worker=>worker.terminate().catch(()=>{}));job.worker=w;check();
+  const read=async(rect,digits,binary=false,psm='7')=>{
+   check();await waitLocal89(w.setParameters({tessedit_pageseg_mode:psm,tessedit_char_whitelist:digits?'0123456789':''}),job,10000);
+   let res=(await waitLocal89(w.recognize(ocrCanvas89(bitmap,rect,sx,sy,binary)),job,15000)).data;check();return {text:String(res.text||'').trim().replace(/\s+/g,''),confidence:Number(res.confidence)||0};
+  };
+  const digit=async(rect,pos)=>{
+   let a=await read(rect,true,false),b=await read(rect,true,true),v=combineDigits89(a,b,pos);
+   if(!v.value&&!plausibleNumber89(a.text,pos)&&!plausibleNumber89(b.text,pos)){let c=await read(rect,true,true,'13');if(plausibleNumber89(c.text,pos)&&c.confidence>=75)v={value:plausibleNumber89(c.text,pos),uncertain:true};}
+   return v;
+  };
+  const roster=homeRoster89();
+  for(let i=0;i<9;i++){
+   status.textContent='先発 '+(i+1)+'/9：名前・背番号・守備を別々に読み取り中…';
+   let p=orderDraft[i],notes=[];
+   const pos=await digit(ScoreGrid89.cell(grid.starter,i,1),true),num=await digit(ScoreGrid89.cell(grid.starter,i,4),false);
+   p.pos=pos.value;p.number=num.value;
+   if(pos.uncertain)notes.push('守備要確認');if(num.uncertain)notes.push('背番号要確認');
+   const matching=roster.filter(q=>p.number&&normalizeNumber89(q.number)===normalizeNumber89(p.number));
+   if(matching.length===1)review.suggestions[i]=matching[0];
+   const n=await read(ScoreGrid89.cell(grid.starter,i,3),false);
+   if(validJapaneseName89(n.text)&&n.confidence>=67)p.name=n.text;
+   else if(validJapaneseName89(n.text)&&n.confidence>=25)review.names[i]=n.text;
+   if(!p.name)notes.push('名前要確認');
+   review.notes[i]=notes;drawDraft();
+  }
+  // Do not silently assign a duplicate position or jersey; mark it for comparison against the original crop.
+  for(let i=0;i<9;i++)for(let field of ['pos','number'])if(orderDraft[i][field]&&orderDraft.filter(p=>p[field]===orderDraft[i][field]).length>1)review.notes[i].push(field==='pos'?'守備重複':'背番号重複');
+  for(let i=0;i<reserveCells.length;i++){
+   status.textContent='控え '+(i+1)+'/'+reserveCells.length+' 読み取り中…';let cell=reserveCells[i],n=await read(cell.name,false),num=await digit(cell.number,false);
+   reserve85[i].number=num.value;if(validJapaneseName89(n.text)&&n.confidence>=67)reserve85[i].name=n.text;
+   drawReserve85();
+  }
+  let complete=orderDraft.filter(p=>p.name&&p.pos&&p.number).length;
+  status.textContent='読み取り完了：先発9行を分割、3項目入力済み '+complete+'人。画像と照合して登録してください。'+(!grid.reserve?' 控え欄は手動登録してください。':'');
+  $('draftStatus').textContent='読み取れない文字は空欄です。名前候補がある場合は確認して選択してください。';
+ }catch(e){
+  if(job.cancelled||e.name==='AbortError')status.textContent='読み取りを中止しました。分割済みの写真を見ながら入力できます。';
+  else status.textContent=(photoReview89?.team===team?'文字読み取りが一部完了しませんでした。分割写真を見ながら入力できます。':'読み取り失敗：')+' '+String(e.message||e);
+ }finally{
+  if(w)await Promise.race([w.terminate().catch(()=>{}),new Promise(resolve=>setTimeout(resolve,1500))]);
+  if(bitmap)bitmap.close();
+  if(localJob89===job)localJob89=null;
+  setOCRBusy871(false);
+  if(photoReview89?.team===editing){drawDraft();drawReserve85();}
+ }
+}
+
 function applyOrderText(){let lines=$('ocrText').value.split(/\r?\n/).filter(x=>x.trim()),count=0;let parsed=[];for(let line of lines){let m=line.trim().match(/^([1-9]|10|11)[\s,，、|]+([1-9]|10|DP|FP|DH)[\s,，、|]+(.+?)[\s,，、|]+(\d{1,3})$/i);if(!m)continue;let i=Number(m[1])-1;parsed.push({i,pos:m[2],name:m[3].trim(),number:m[4]})}if(!parsed.length)return alert('認識できる行がありません。例：1 8 山田太郎 41 のように1行ずつ入力してください');if(!confirm(parsed.length+'人分を現在選択中のチームに反映します。既存の選手名を上書きしますか？'))return;for(let p of parsed){while(s.teams[editing].length<=p.i)s.teams[editing].push(player());Object.assign(s.teams[editing][p.i],{name:p.name,number:p.number,pos:p.pos})}render();$('ocrReview').classList.add('hidden');alert(parsed.length+'人を反映しました。選手名・打順・背番号を確認してください。')}
 async function startOrderOCR(){try{await recognizeOrder()}catch(e){$('ocrStatus').textContent='読み取り開始失敗：'+String(e.message||e).replace(/AIza[\w-]+/g,'[非表示]');if($('ocrMode852').value==='gemini')$('localFallback871').hidden=false;}}
-let previousPhotoURL=null;function chooseOrderPhoto(e){let f=e.target.files&&e.target.files[0];if(!f)return;if(f.type&&!f.type.startsWith('image/'))return alert('画像ファイルを選んでください');selectedOrderPhoto=f;if(previousPhotoURL)URL.revokeObjectURL(previousPhotoURL);previousPhotoURL=URL.createObjectURL(f);$('photoPreview').src=previousPhotoURL;$('photoPreview').classList.remove('hidden');$('ocrStatus').textContent='写真を選択しました。自動読み取りを開始します…';$('ocrReview').classList.add('hidden');startOrderOCR();} $('libraryPhoto').addEventListener('change',chooseOrderPhoto);
+let previousPhotoURL=null;function chooseOrderPhoto(e){let f=e.target.files&&e.target.files[0];if(!f)return;if(f.type&&!f.type.startsWith('image/'))return alert('画像ファイルを選んでください');photoReview89=null;selectedOrderPhoto=f;if(previousPhotoURL)URL.revokeObjectURL(previousPhotoURL);previousPhotoURL=URL.createObjectURL(f);$('photoPreview').src=previousPhotoURL;$('photoPreview').classList.remove('hidden');$('ocrStatus').textContent='写真を選択しました。自動読み取りを開始します…';$('ocrReview').classList.add('hidden');startOrderOCR();} $('libraryPhoto').addEventListener('change',chooseOrderPhoto);
 function playerId(p){let n=String(p.name||'').trim().normalize('NFKC');if(!n)return '';let q=playerLibrary.find(x=>x.name.trim().normalize('NFKC')===n);if(!q){q={name:p.name,number:p.number};playerLibrary.push(q)}if(!q.id)q.id=crypto.randomUUID();savePlayerLibrary();return q.id}
 function closeRunner843(){let m=$('runnerMenu843');if(m){m.classList.add('hidden');m.innerHTML=''}}
 function openRunner843(base){if(s.finished||pending||s.outs>=3||s.bases[base]===null)return;let m=$('runnerMenu843'),idx=s.bases[base],p=s.teams[s.half][idx],dest=['二塁','三塁','本塁'][base];m.innerHTML='<b>'+esc(p.name||'未登録')+'：走塁メニュー</b><div class="grid" style="margin-top:8px">'+[['sb','盗塁成功（'+dest+'へ）'],['cs','盗塁失敗（アウト）'],['advance','進塁（盗塁なし）'],['out','走塁アウト']].map(([k,v])=>'<button data-action="'+k+'">'+v+'</button>').join('')+'<button data-action="cancel">キャンセル</button></div>';m.classList.remove('hidden');let half=s.half,inning=s.inning;m.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.action==='cancel')return closeRunner843();if(s.half!==half||s.inning!==inning||s.bases[base]!==idx)return closeRunner843();runnerAction843(base,b.dataset.action)})}
@@ -242,6 +486,7 @@ function requestGuard88(c,u,g,done){
  }).catch(e=>{if(guardRequest88===req){guardRequest88=null;console.warn('端末内の入力権確認に失敗',e);done();}});
 }
 window.scoreWriteAllowed88=()=>held&&canEdit&&!!user&&guarded88(code,user.uid);
+window.scoreTeamKey89=()=>code;
 const resumeStatus88=(message,warn=false)=>{el('resumeState88').textContent=message;el('resumeState88').dataset.warn=String(warn);};
 function restoreLocal88(){
  try{let saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&Array.isArray(saved.teams)&&Array.isArray(saved.plays)){

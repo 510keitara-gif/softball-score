@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ソフトボール簡単スコア Ver.9.2 自動進塁・操作ガイド付き</title><meta name="theme-color" content="#141414"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="ソフトスコア"><link rel="apple-touch-icon" sizes="180x180" href="./softball-icon-180.png"><link rel="icon" type="image/png" sizes="192x192" href="./softball-icon-192.png"><link rel="manifest" href="./softball-manifest.json"><style>:root{font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;color:#142b27;background:#f2f6f4}*{box-sizing:border-box}body{margin:0;padding:14px 12px 80px;max-width:750px;margin:auto}h1{font-size:21px;margin:7px 0}h2{font-size:17px;margin:0 0 10px}.panel{background:white;border-radius:15px;padding:14px;margin:12px 0;box-shadow:0 1px 6px #0001}button,input,select{font:inherit}button{border:0;border-radius:10px;padding:11px 12px;background:#e7efeb;color:#153b30;font-weight:650;cursor:pointer}button.primary{background:#146b4c;color:white}button.warn{background:#fff0e9;color:#9b3a17}button:disabled{opacity:.45}input,select{border:1px solid #ccd9d3;border-radius:8px;padding:9px;min-width:0;background:white}input[type=number]{width:70px}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row>*{flex-shrink:0}.grow{flex:1;min-width:90px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.grid button{min-height:48px}.muted{font-size:12px;color:#63746e}.score{width:100%;border-collapse:collapse;text-align:center;font-size:13px}.score th,.score td{padding:7px 3px;border-bottom:1px solid #e5ede8}.score th:first-child,.score td:first-child{text-align:left;white-space:nowrap}.pill{display:inline-block;padding:5px 10px;background:#dcefe4;border-radius:20px;font-weight:700}.diamond{position:relative;width:165px;height:160px;margin:5px auto 14px}.base{position:absolute;transform:rotate(45deg);width:44px;height:44px;border:2px solid #4e8e72;background:#fff;border-radius:5px}.base.on{background:#f2bc48}.base span{display:block;transform:rotate(-45deg);text-align:center;line-height:40px;font-size:12px}.b2{left:61px;top:5px}.b1{right:3px;top:60px}.b3{left:3px;top:60px}.home{position:absolute;left:68px;bottom:0;font-size:23px}.tabs{display:flex;gap:7px}.tabs button{flex:1}.active{background:#146b4c;color:white}table.roster{width:100%;border-collapse:collapse}.roster td{padding:4px 2px}.roster input{width:100%;padding:7px 4px;font-size:14px}.roster .num{width:44px}.roster .pos{width:45px}.notice{background:#fff8e8;border-radius:9px;padding:9px;font-size:12px;line-height:1.5}.hidden{display:none}.small{font-size:12px}.stat{overflow:auto}#photoPreview{max-width:100%;max-height:230px;object-fit:contain}.photoPick{display:inline-block;background:#e7efeb;color:#153b30;border-radius:10px;padding:11px 12px;font-weight:650;cursor:pointer}.photoPick input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}.photoPick:focus-within{outline:2px solid #146b4c}.avatar{width:46px;height:46px;object-fit:cover;border-radius:50%;border:2px solid #c9ddd2;vertical-align:middle}.avatar.small{width:30px;height:30px}.photoCell{display:flex;align-items:center;gap:5px}.photoCell input{max-width:100%}.photoHelp{font-size:12px;color:#526b60}.tempPanel{border:1px solid #d7e7db;padding:10px;border-radius:12px;margin-top:12px;background:#f7fbf8}.base{width:54px;height:54px}.base span{font-size:10px;line-height:15px;padding-top:4px;word-break:break-all}.b2{left:56px}.b1{right:0}.b3{left:0}[hidden]{display:none!important}#online{order:-1}</style><style id="team-proto-css">.teamBadge{background:#e8f3ee;border-radius:9px;padding:8px;margin:8px 0}.teamBox{border:1px solid #d9e6df;padding:10px;border-radius:10px;margin-top:9px}.teamBox input{max-width:100%}.teamBox button{margin:3px}.teamHelp{font-size:12px;color:#526b60;line-height:1.6}.teamDanger{background:#fff2e9;padding:9px;border-radius:9px;font-size:12px}</style><style>[hidden]{display:none!important}.viewerGrid86{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}.viewerGrid86 button{min-height:64px;font-size:16px;border-radius:12px}.viewerGrid86 button[aria-pressed=true]{outline:3px solid #147d65;outline-offset:2px}#liveScore{font-size:20px;font-weight:700;line-height:1.6;overflow-wrap:anywhere;background:#e8f3ee;padding:16px;border-radius:12px}#history84 details,#ranking84 details{padding:12px 4px;border-bottom:1px solid #d9e6df}#album86{padding:16px;background:#f2f6f4;border-radius:12px}</style><style>#online.viewer-mode86[data-view86=live] #archive84,#online.viewer-mode86[data-view86=album] #archive84,#online.viewer-mode86:not([data-view86=live]) #liveBox,#online.viewer-mode86[data-view86=rank] #history84,#online.viewer-mode86[data-view86=history] #ranking84,#online.viewer-mode86[data-view86=history] #rank84{display:none!important}body.score-locked88 > .panel:not(#online){display:none!important}
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ソフトボール簡単スコア Ver.9.3 自動進塁・操作ガイド付き</title><meta name="theme-color" content="#141414"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="ソフトスコア"><link rel="apple-touch-icon" sizes="180x180" href="./softball-icon-180.png"><link rel="icon" type="image/png" sizes="192x192" href="./softball-icon-192.png"><link rel="manifest" href="./softball-manifest.json"><style>:root{font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;color:#142b27;background:#f2f6f4}*{box-sizing:border-box}body{margin:0;padding:14px 12px 80px;max-width:750px;margin:auto}h1{font-size:21px;margin:7px 0}h2{font-size:17px;margin:0 0 10px}.panel{background:white;border-radius:15px;padding:14px;margin:12px 0;box-shadow:0 1px 6px #0001}button,input,select{font:inherit}button{border:0;border-radius:10px;padding:11px 12px;background:#e7efeb;color:#153b30;font-weight:650;cursor:pointer}button.primary{background:#146b4c;color:white}button.warn{background:#fff0e9;color:#9b3a17}button:disabled{opacity:.45}input,select{border:1px solid #ccd9d3;border-radius:8px;padding:9px;min-width:0;background:white}input[type=number]{width:70px}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row>*{flex-shrink:0}.grow{flex:1;min-width:90px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.grid button{min-height:48px}.muted{font-size:12px;color:#63746e}.score{width:100%;border-collapse:collapse;text-align:center;font-size:13px}.score th,.score td{padding:7px 3px;border-bottom:1px solid #e5ede8}.score th:first-child,.score td:first-child{text-align:left;white-space:nowrap}.pill{display:inline-block;padding:5px 10px;background:#dcefe4;border-radius:20px;font-weight:700}.diamond{position:relative;width:165px;height:160px;margin:5px auto 14px}.base{position:absolute;transform:rotate(45deg);width:44px;height:44px;border:2px solid #4e8e72;background:#fff;border-radius:5px}.base.on{background:#f2bc48}.base span{display:block;transform:rotate(-45deg);text-align:center;line-height:40px;font-size:12px}.b2{left:61px;top:5px}.b1{right:3px;top:60px}.b3{left:3px;top:60px}.home{position:absolute;left:68px;bottom:0;font-size:23px}.tabs{display:flex;gap:7px}.tabs button{flex:1}.active{background:#146b4c;color:white}table.roster{width:100%;border-collapse:collapse}.roster td{padding:4px 2px}.roster input{width:100%;padding:7px 4px;font-size:14px}.roster .num{width:44px}.roster .pos{width:45px}.notice{background:#fff8e8;border-radius:9px;padding:9px;font-size:12px;line-height:1.5}.hidden{display:none}.small{font-size:12px}.stat{overflow:auto}#photoPreview{max-width:100%;max-height:230px;object-fit:contain}.photoPick{display:inline-block;background:#e7efeb;color:#153b30;border-radius:10px;padding:11px 12px;font-weight:650;cursor:pointer}.photoPick input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}.photoPick:focus-within{outline:2px solid #146b4c}.avatar{width:46px;height:46px;object-fit:cover;border-radius:50%;border:2px solid #c9ddd2;vertical-align:middle}.avatar.small{width:30px;height:30px}.photoCell{display:flex;align-items:center;gap:5px}.photoCell input{max-width:100%}.photoHelp{font-size:12px;color:#526b60}.tempPanel{border:1px solid #d7e7db;padding:10px;border-radius:12px;margin-top:12px;background:#f7fbf8}.base{width:54px;height:54px}.base span{font-size:10px;line-height:15px;padding-top:4px;word-break:break-all}.b2{left:56px}.b1{right:0}.b3{left:0}[hidden]{display:none!important}#online{order:-1}</style><style id="team-proto-css">.teamBadge{background:#e8f3ee;border-radius:9px;padding:8px;margin:8px 0}.teamBox{border:1px solid #d9e6df;padding:10px;border-radius:10px;margin-top:9px}.teamBox input{max-width:100%}.teamBox button{margin:3px}.teamHelp{font-size:12px;color:#526b60;line-height:1.6}.teamDanger{background:#fff2e9;padding:9px;border-radius:9px;font-size:12px}</style><style>[hidden]{display:none!important}.viewerGrid86{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}.viewerGrid86 button{min-height:64px;font-size:16px;border-radius:12px}.viewerGrid86 button[aria-pressed=true]{outline:3px solid #147d65;outline-offset:2px}#liveScore{font-size:20px;font-weight:700;line-height:1.6;overflow-wrap:anywhere;background:#e8f3ee;padding:16px;border-radius:12px}#history84 details,#ranking84 details{padding:12px 4px;border-bottom:1px solid #d9e6df}#album86{padding:16px;background:#f2f6f4;border-radius:12px}</style><style>#online.viewer-mode86[data-view86=live] #archive84,#online.viewer-mode86[data-view86=album] #archive84,#online.viewer-mode86:not([data-view86=live]) #liveBox,#online.viewer-mode86[data-view86=rank] #history84,#online.viewer-mode86[data-view86=history] #ranking84,#online.viewer-mode86[data-view86=history] #rank84{display:none!important}body.score-locked88 > .panel:not(#online){display:none!important}
 .install88{background:#fff;border:1px solid #d6dfda;padding:10px 12px;border-radius:12px;margin:10px 0;font-size:14px}
 .install88 button{margin:4px 0}.save88{font-size:13px;margin:5px 0;color:#315b45}.save88[data-error="true"]{color:#a3281a;font-weight:700}
 #resumeState88{font-size:13px;line-height:1.5;color:#315b45;margin:6px 0}#resumeState88[data-warn="true"]{color:#975917}
@@ -31,7 +31,7 @@
 .cropTools91{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
 .cropTools91 button{background:#314044;color:#fff;font-size:13px;padding:10px}
 #cropMessage91{min-height:30px}
-/* Ver.9.2: beginner guidance, readable runner photos and face-photo registration. */
+/* Ver.9.3: beginner guidance, readable runner photos and face-photo registration. */
 .guide92{background:white;border:1px solid #cbded4;border-radius:13px;margin:10px 0;padding:12px 14px}
 .guide92 summary{font-size:16px;font-weight:700;color:#165d44;cursor:pointer}
 .guide92 ol{padding-left:22px;margin:10px 0;font-size:13px;line-height:1.5}
@@ -54,7 +54,18 @@
 .photoPick92 input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
 .faceBatchRow92{display:flex;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #dce8e0}
 .faceBatchRow92 img{width:65px;height:65px;object-fit:cover;border-radius:9px}.faceBatchRow92 select{flex:1;min-width:0}
-</style></head><body class="score-locked88"><h1>⚾ ソフトボール簡単スコア</h1><div class="muted">Ver.9.2 自動進塁・操作ガイド付き</div><div class="muted">1人で両チームを記録 · 1プレーごとに端末に自動保存</div>
+/* Persistent photo controls: no recreation while the iOS picker is open. */
+#faceUpload93{scroll-margin-top:12px;background:#f5faf7;border:1px solid #c8e0d1;border-radius:12px;padding:12px;margin:12px 0}
+#faceTarget93{width:100%;margin:6px 0 10px}
+.faceInputs93{display:grid;gap:8px;margin:10px 0}
+.faceInputs93 label{font-size:13px;font-weight:650}
+.faceInputs93 input[type=file]{display:block;width:100%;max-width:100%;margin-top:4px;background:white;padding:7px;font-size:13px;min-height:42px}
+.faceInputs93 input[type=file]::file-selector-button{background:#176b4d;color:white;border:0;border-radius:7px;padding:8px 10px;font-weight:650;cursor:pointer}
+#faceStatus92{white-space:pre-wrap;background:#fff;border:1px solid #c8e0d1;color:#1c6249;padding:10px;border-radius:9px;min-height:36px;font-weight:650;font-size:13px}
+#faceStatus92[data-error="true"]{background:#fff1e6;color:#963811;border-color:#eec8a9}
+.faceBatchRow92 .facePreview93{width:65px;height:65px;display:grid;place-items:center;border-radius:9px;background:#e6eee9;color:#45675a;flex:none;text-align:center;font-size:11px;overflow:hidden}
+.faceBatchRow92 .facePreview93 img{width:65px;height:65px;object-fit:cover}
+</style></head><body class="score-locked88"><h1>⚾ ソフトボール簡単スコア</h1><div class="muted">Ver.9.3 自動進塁・操作ガイド付き</div><div class="muted">1人で両チームを記録 · 1プレーごとに端末に自動保存</div>
 <details id="intro92" class="guide92" open><summary>🔰 はじめての方・使い方</summary>
 <ol>
 <li><b>ログイン</b>：初回はメールアドレスとパスワードで新規登録します。</li>
@@ -65,7 +76,7 @@
 <li><b>試合開始</b>：単打・二塁打などを押し、自動設定された進塁を確認して記録。走者をタップすると盗塁などを入力できます。試合終了時はチーム画面から「試合終了・保存」。</li>
 </ol><div class="row"><button type="button" onclick="jumpGuide92('online')">ログイン・チーム</button><button type="button" onclick="jumpGuide92('orderSetup92')">オーダー登録</button><button type="button" onclick="jumpGuide92('photoSetup92')">顔写真</button><button type="button" onclick="jumpGuide92('playSetup92')">試合入力</button></div></details>
 <div id="install88" class="install88" hidden><button class="primary" id="installButton88">📲 アプリをインストール</button><div id="installHelp88" hidden></div></div>
-<div id="localSave88" class="save88" role="status" aria-live="polite">試合データはこの端末に保存されます</div><div class="panel" id="matchSetup92"><div class="row"><input id="team0" class="grow" aria-label="先攻チーム名" value="先攻チーム"><span>対</span><input id="team1" class="grow" aria-label="後攻チーム名" value="後攻チーム"></div><div class="row" style="margin-top:10px"><label>自チームは <select id="homeTeam" onchange="setHomeTeam(this.value)"><option value="0">先攻</option><option value="1">後攻</option></select></label><button onclick="newGame()" class="warn">新しい試合</button><button onclick="exportData()">記録を書き出す</button><label class="small">読み込み <input type="file" id="import" accept="application/json" style="width:155px"></label></div></div><div class="panel" id="online"><h2>🔒 チーム共有 Ver.9.2</h2><p class="notice">試験版：仮名でテストしてください。速報・試合履歴・個人成績は承認済みのチーム内で共有されます。顔写真は同意済みのもののみ共有してください。</p><div id="cloudStatus" role="status">接続準備中…</div><div id="resumeState88" role="status" aria-live="polite"></div><button id="reconnect88" type="button" hidden>接続・入力権を再確認</button><div id="loginBox"><div class="row"><input id="email" type="email" placeholder="メールアドレス" class="grow"><input id="password" type="password" placeholder="パスワード（6文字以上）" class="grow"></div><button id="signup">新規登録</button> <button id="login">ログイン</button></div><div id="cloudUser" hidden><p id="account"></p><button id="logout">ログアウト</button><div class="teamBox"><input id="cloudName" placeholder="新規チーム名"><button id="createTeam">チーム作成</button></div><div class="teamBox"><input id="cloudCode" placeholder="チームコード"><button id="openTeam">チームを開く</button><input id="applicant" placeholder="申請者名（仮名）"><button id="applyTeam">参加申請</button></div><p id="teamState"></p><div id="ownerBox" hidden><h2>参加申請・承認済み</h2><div id="members"></div></div><div id="editBox" hidden><p id="lockState"></p><button id="claim" disabled>入力を開始</button><button id="resume87" hidden>この端末で入力を再開</button><button id="release">入力を終了</button><button id="forceRelease" hidden>入力権を強制解除</button><p class="notice">入力は1端末ずつ。交代時は記録を書き出して次の担当端末に読み込んでください。速報だけでは試合記録は復元されません。</p><button id="publishScore">現在のスコアを配信</button><label><input type="checkbox" id="autoPublish"> スコア変更時に自動配信</label></div><nav id="viewer86" hidden aria-label="チームメニュー"><div class="viewerGrid86"><button data-view86="live">⚾ 試合速報</button><button data-view86="history">📅 試合履歴</button><button data-view86="rank">🏆 個人成績</button><button data-view86="album">📷 写真アルバム</button></div><p id="album86" hidden>写真アルバムは準備中です。</p></nav><section id="archive84" hidden><h2>試合履歴・年間個人成績</h2><div id="finish84" hidden><label>試合日 <input type="date" id="date84"></label><select id="kind84"><option>公式戦</option><option>練習試合</option></select><input id="event84" placeholder="大会名（任意）"><button id="save84" type="button">試合終了・保存</button><div id="saveStatus84" role="status" aria-live="polite"></div><button onclick="steal84()">盗塁を記録</button><label><input type="checkbox" id="consent84"> 保護者の同意済み顔写真を共有する</label></div><label>年度 <input id="year84" type="number" min="2000" max="2100"></label><select id="filter84"><option>全試合</option><option>公式戦</option><option>練習試合</option></select><select id="rank84"><option value="avg">打率</option><option value="sb">盗塁</option><option value="rbi">打点</option><option value="hr">ホームラン</option></select><div id="ranking84"></div><div id="history84"></div></section><div id="liveBox" hidden><h2>オンライン試合速報</h2><div id="liveScore"></div></div></div></div><div class="panel"><h2>試合スコア</h2><div id="score"></div><div class="row" style="margin-top:12px"><span id="phase" class="pill"></span><span id="outs"></span><button onclick="changeSide()">攻守交代</button><button onclick="undo()">↶ 取り消す</button></div></div><div class="panel" id="orderSetup92"><div class="tabs"><button id="tab0" onclick="setTeam(0)">先攻の選手</button><button id="tab1" onclick="setTeam(1)">後攻の選手</button></div><h2 style="margin-top:14px">オーダー登録</h2><div class="notice">枠に合わせて用紙全体（控え欄まで）を近くから撮影してください。写真から罫線を検出して1人ずつ切り分けます。先発9人の写真と認識結果を並べて確認できます。認識した名前は候補も仮入力します。読めない欄だけ手入力してください。初回の文字認識モデル読み込みには通信が必要です。</div><div class="teamBox"><b>Gemini API 読み取り試験</b><p class="notice">Geminiは架空の選手名の画像だけで試験してください。画像はGoogleへ送信されます。実在する選手の情報を含む画像は端末内OCRを選択してください。サーバー混雑時は自動で最大2回再試行します。</p><label>方式 <select id="ocrMode852"><option value="local">端末内OCR（画像送信なし・推奨）</option><option value="gemini">Gemini AI（架空データ試験用）</option></select></label><div class="muted">AI接続：サーバー経由（ログイン・編集権限が必要）</div><label><input type="checkbox" id="fiction852"> 架空の選手情報のみの画像です</label></div><div class="row" style="margin:10px 0"><button id="guideCamera90" type="button">📷 枠に合わせて撮影</button><label class="photoPick">保存済み写真を選択<input type="file" id="libraryPhoto" accept="image/*,.heic,.heif"></label><button id="adjustLibrary91" type="button" hidden>写真の範囲を調整</button><button id="ocrRetry871" type="button" onclick="startOrderOCR()">再読み取り</button><button id="splitOnly89" type="button" onclick="prepareOnly89()">写真を分割して手入力</button><button id="localFallback871" type="button" onclick="startLocalFallback871()" hidden>端末内OCRで読み取る</button><button id="ocrCancel871" type="button" onclick="cancelOCR871()" hidden>中止</button><span class="muted" id="ocrStatus" role="status" aria-live="polite"></span><details><summary>写真の範囲調整（用紙の外枠）</summary><p class="muted">通常は自動検出します。正面から撮影し、外枠が検出できない場合のみ下の範囲を設定してください。</p><label><input id="manualCrop89" type="checkbox"> 手動で用紙の外枠を指定する</label><div class="row">左<input id="left85" type="number" value="6" min="0" max="99" style="width:55px">上<input id="top85" type="number" value="5.3" step="0.1" style="width:55px">右<input id="right85" type="number" value="94" style="width:55px">下<input id="bottom85" type="number" value="97.3" step="0.1" style="width:55px"></div><button id="ocrRetryCrop871" type="button" onclick="startOrderOCR()">再読み取り</button></details></div><img id="photoPreview" class="hidden" alt="オーダー表の写真" >
+<div id="localSave88" class="save88" role="status" aria-live="polite">試合データはこの端末に保存されます</div><div class="panel" id="matchSetup92"><div class="row"><input id="team0" class="grow" aria-label="先攻チーム名" value="先攻チーム"><span>対</span><input id="team1" class="grow" aria-label="後攻チーム名" value="後攻チーム"></div><div class="row" style="margin-top:10px"><label>自チームは <select id="homeTeam" onchange="setHomeTeam(this.value)"><option value="0">先攻</option><option value="1">後攻</option></select></label><button onclick="newGame()" class="warn">新しい試合</button><button onclick="exportData()">記録を書き出す</button><label class="small">読み込み <input type="file" id="import" accept="application/json" style="width:155px"></label></div></div><div class="panel" id="online"><h2>🔒 チーム共有 Ver.9.3</h2><p class="notice">試験版：仮名でテストしてください。速報・試合履歴・個人成績は承認済みのチーム内で共有されます。顔写真は同意済みのもののみ共有してください。</p><div id="cloudStatus" role="status">接続準備中…</div><div id="resumeState88" role="status" aria-live="polite"></div><button id="reconnect88" type="button" hidden>接続・入力権を再確認</button><div id="loginBox"><div class="row"><input id="email" type="email" placeholder="メールアドレス" class="grow"><input id="password" type="password" placeholder="パスワード（6文字以上）" class="grow"></div><button id="signup">新規登録</button> <button id="login">ログイン</button></div><div id="cloudUser" hidden><p id="account"></p><button id="logout">ログアウト</button><div class="teamBox"><input id="cloudName" placeholder="新規チーム名"><button id="createTeam">チーム作成</button></div><div class="teamBox"><input id="cloudCode" placeholder="チームコード"><button id="openTeam">チームを開く</button><input id="applicant" placeholder="申請者名（仮名）"><button id="applyTeam">参加申請</button></div><p id="teamState"></p><div id="ownerBox" hidden><h2>参加申請・承認済み</h2><div id="members"></div></div><div id="editBox" hidden><p id="lockState"></p><button id="claim" disabled>入力を開始</button><button id="resume87" hidden>この端末で入力を再開</button><button id="release">入力を終了</button><button id="forceRelease" hidden>入力権を強制解除</button><p class="notice">入力は1端末ずつ。交代時は記録を書き出して次の担当端末に読み込んでください。速報だけでは試合記録は復元されません。</p><button id="publishScore">現在のスコアを配信</button><label><input type="checkbox" id="autoPublish"> スコア変更時に自動配信</label></div><nav id="viewer86" hidden aria-label="チームメニュー"><div class="viewerGrid86"><button data-view86="live">⚾ 試合速報</button><button data-view86="history">📅 試合履歴</button><button data-view86="rank">🏆 個人成績</button><button data-view86="album">📷 写真アルバム</button></div><p id="album86" hidden>写真アルバムは準備中です。</p></nav><section id="archive84" hidden><h2>試合履歴・年間個人成績</h2><div id="finish84" hidden><label>試合日 <input type="date" id="date84"></label><select id="kind84"><option>公式戦</option><option>練習試合</option></select><input id="event84" placeholder="大会名（任意）"><button id="save84" type="button">試合終了・保存</button><div id="saveStatus84" role="status" aria-live="polite"></div><button onclick="steal84()">盗塁を記録</button><label><input type="checkbox" id="consent84"> 保護者の同意済み顔写真を共有する</label></div><label>年度 <input id="year84" type="number" min="2000" max="2100"></label><select id="filter84"><option>全試合</option><option>公式戦</option><option>練習試合</option></select><select id="rank84"><option value="avg">打率</option><option value="sb">盗塁</option><option value="rbi">打点</option><option value="hr">ホームラン</option></select><div id="ranking84"></div><div id="history84"></div></section><div id="liveBox" hidden><h2>オンライン試合速報</h2><div id="liveScore"></div></div></div></div><div class="panel"><h2>試合スコア</h2><div id="score"></div><div class="row" style="margin-top:12px"><span id="phase" class="pill"></span><span id="outs"></span><button onclick="changeSide()">攻守交代</button><button onclick="undo()">↶ 取り消す</button></div></div><div class="panel" id="orderSetup92"><div class="tabs"><button id="tab0" onclick="setTeam(0)">先攻の選手</button><button id="tab1" onclick="setTeam(1)">後攻の選手</button></div><h2 style="margin-top:14px">オーダー登録</h2><div class="notice">枠に合わせて用紙全体（控え欄まで）を近くから撮影してください。写真から罫線を検出して1人ずつ切り分けます。先発9人の写真と認識結果を並べて確認できます。認識した名前は候補も仮入力します。読めない欄だけ手入力してください。初回の文字認識モデル読み込みには通信が必要です。</div><div class="teamBox"><b>Gemini API 読み取り試験</b><p class="notice">Geminiは架空の選手名の画像だけで試験してください。画像はGoogleへ送信されます。実在する選手の情報を含む画像は端末内OCRを選択してください。サーバー混雑時は自動で最大2回再試行します。</p><label>方式 <select id="ocrMode852"><option value="local">端末内OCR（画像送信なし・推奨）</option><option value="gemini">Gemini AI（架空データ試験用）</option></select></label><div class="muted">AI接続：サーバー経由（ログイン・編集権限が必要）</div><label><input type="checkbox" id="fiction852"> 架空の選手情報のみの画像です</label></div><div class="row" style="margin:10px 0"><button id="guideCamera90" type="button">📷 枠に合わせて撮影</button><label class="photoPick">保存済み写真を選択<input type="file" id="libraryPhoto" accept="image/*,.heic,.heif"></label><button id="adjustLibrary91" type="button" hidden>写真の範囲を調整</button><button id="ocrRetry871" type="button" onclick="startOrderOCR()">再読み取り</button><button id="splitOnly89" type="button" onclick="prepareOnly89()">写真を分割して手入力</button><button id="localFallback871" type="button" onclick="startLocalFallback871()" hidden>端末内OCRで読み取る</button><button id="ocrCancel871" type="button" onclick="cancelOCR871()" hidden>中止</button><span class="muted" id="ocrStatus" role="status" aria-live="polite"></span><details><summary>写真の範囲調整（用紙の外枠）</summary><p class="muted">通常は自動検出します。正面から撮影し、外枠が検出できない場合のみ下の範囲を設定してください。</p><label><input id="manualCrop89" type="checkbox"> 手動で用紙の外枠を指定する</label><div class="row">左<input id="left85" type="number" value="6" min="0" max="99" style="width:55px">上<input id="top85" type="number" value="5.3" step="0.1" style="width:55px">右<input id="right85" type="number" value="94" style="width:55px">下<input id="bottom85" type="number" value="97.3" step="0.1" style="width:55px"></div><button id="ocrRetryCrop871" type="button" onclick="startOrderOCR()">再読み取り</button></details></div><img id="photoPreview" class="hidden" alt="オーダー表の写真" >
 <div id="ocrReview" class="hidden" style="background:#f3f7f4;padding:12px;border-radius:12px;margin-bottom:12px">
 <b>写真の読み取り結果（参考）</b><p class="muted">手書き文字は誤認識が多いため、下の9人表で必ず確認してください。読み取り結果を見ながら選手を選べます。</p>
 <textarea id="ocrText" rows="6" style="width:100%;font:13px/1.5 monospace;border:1px solid #ccd9d3;border-radius:8px;padding:9px"></textarea>
@@ -78,7 +89,15 @@
 <details id="reserveDetails89"><summary>控え選手の確認・登録</summary><div id="reserve85"></div><button onclick="reserve85.push({name:'',number:''});markUnconfirmed89();drawReserve85()">＋控え選手</button><p class="muted">控えは別枠に保存します。先発打順には追加しません。</p></details><p id="draftStatus" class="muted" role="status"></p>
 </div>
 <div style="overflow:auto"><table class="roster"><thead><tr><th>打順</th><th>選手名</th><th>背番</th><th>守備</th></tr></thead><tbody id="roster"></tbody></table></div><div id="savedRes854" class="muted"></div><div class="row" style="margin-top:8px"><button onclick="addPlayer()">＋ 選手を追加</button><span class="muted">打順は上から順番</span></div></div><div class="panel" id="photoSetup92"><h2>自チームの顔写真</h2><p class="photoHelp">オーダー表には顔写真がないため、顔写真は選手ごとに初回だけ登録します。次の試合は登録済みの同じ名前・背番号の選手に表示されます。登録前に保護者の同意を確認してください。写真はこの端末に保存され、共有は試合保存時に別途同意を選んだ場合のみです。</p><div class="row"><span id="photoSide92" class="pill"></span><button type="button" onclick="jumpGuide92('matchSetup92')">自チームを変更</button><button onclick="exportPhotos()">写真をバックアップ</button><label class="small">写真を復元 <input type="file" id="photoImport" accept="application/json"></label></div><div id="photoRoster"></div>
-<div class="teamBox"><b>まとめて写真を登録</b><p class="muted">複数の顔写真を一度に選んで、写真ごとに選手を指定してください。</p><label class="photoPick92">📷 複数の写真を選択<input type="file" id="faceBatchInput92" accept="image/*,.heic,.heif" multiple></label><div id="faceBatchBox92" hidden><div id="faceBatchList92"></div><div class="row" style="margin-top:8px"><button id="saveFaces92" type="button" class="primary">割り当てた写真を保存</button><button id="clearFaces92" type="button">キャンセル</button></div></div><p id="faceStatus92" role="status" aria-live="polite" class="muted"></p></div></div><div class="panel" id="playSetup92"><h2>打席・走塁の記録</h2><div id="batter"></div><div id="temporary" class="tempPanel"></div><div class="diamond"><div id="base2" class="base b2"><span>二塁</span></div><div id="base1" class="base b1"><span>一塁</span></div><div id="base3" class="base b3"><span>三塁</span></div><div class="home">⌂</div></div><div class="muted" style="text-align:center;margin-bottom:10px">黄色＝走者あり。自チームの登録済み顔写真を表示。走者をタップすると盗塁・進塁メニューが開きます。</div><div id="runnerMenu843" class="hidden" style="padding:12px;background:#eef5ef;border-radius:12px;margin:8px 0"></div><div id="resultButtons" class="grid"></div><div id="advance" class="hidden"><h2 style="margin-top:15px">進塁・得点を確認</h2><div class="notice">安打や四死球に合わせて進塁先と打点を仮設定しました。実際と違うところだけ変更して記録してください。</div><div id="runnerFields"></div><div class="row" style="margin-top:12px"><button id="commitPlay92" class="primary grow" onclick="commitPlay()">このプレーを記録</button><button onclick="cancelPlay()">キャンセル</button></div></div><div class="row" style="margin-top:12px"><button onclick="manualAdjust()">得点・アウトを手動調整</button></div></div><div class="panel"><h2>選手別打撃成績</h2><div class="stat" id="stats"></div><div class="muted">打率＝安打÷打数。打点は安打などで自動計算し、実際と違う場合は修正できます。犠打・犠飛など細かな公式記録には未対応です。</div></div><div id="cameraGuide90" class="cameraGuide90" role="dialog" aria-modal="true" aria-label="オーダー表撮影" hidden>
+<div id="faceUpload93"><b>顔写真を登録・変更</b><p class="muted">選手を選び、下の写真ボタンを押してください。選んだ写真が表示されたら「写真を保存」を押します。</p>
+<label for="faceTarget93">選手名</label><select id="faceTarget93"><option value="">選手を指定</option></select>
+<div class="faceInputs93">
+<label for="faceSingleInput93">写真フォルダから１枚<input type="file" id="faceSingleInput93" accept="image/*,.heic,.heif"></label>
+<label for="faceCameraInput93">その場で撮影<input type="file" id="faceCameraInput93" accept="image/*" capture="environment"></label>
+<label for="faceBatchInput92">複数の写真をまとめて選択<input type="file" id="faceBatchInput92" accept="image/*,.heic,.heif" multiple></label>
+</div>
+<p id="faceStatus92" role="status" aria-live="polite">先に選手を指定してください。複数選択の場合は画像ごとに割り当てられます。</p>
+<div id="faceBatchBox92" hidden><div id="faceBatchList92"></div><label class="ocr89Confirm" style="margin-top:8px"><input type="checkbox" id="faceConsent93">保護者の同意済みの写真です。</label><div class="row" style="margin-top:8px"><button id="saveFaces92" type="button" class="primary">写真を保存</button><button id="clearFaces92" type="button">選択を取り消す</button></div></div></div></div><div class="panel" id="playSetup92"><h2>打席・走塁の記録</h2><div id="batter"></div><div id="temporary" class="tempPanel"></div><div class="diamond"><div id="base2" class="base b2"><span>二塁</span></div><div id="base1" class="base b1"><span>一塁</span></div><div id="base3" class="base b3"><span>三塁</span></div><div class="home">⌂</div></div><div class="muted" style="text-align:center;margin-bottom:10px">黄色＝走者あり。自チームの登録済み顔写真を表示。走者をタップすると盗塁・進塁メニューが開きます。</div><div id="runnerMenu843" class="hidden" style="padding:12px;background:#eef5ef;border-radius:12px;margin:8px 0"></div><div id="resultButtons" class="grid"></div><div id="advance" class="hidden"><h2 style="margin-top:15px">進塁・得点を確認</h2><div class="notice">安打や四死球に合わせて進塁先と打点を仮設定しました。実際と違うところだけ変更して記録してください。</div><div id="runnerFields"></div><div class="row" style="margin-top:12px"><button id="commitPlay92" class="primary grow" onclick="commitPlay()">このプレーを記録</button><button onclick="cancelPlay()">キャンセル</button></div></div><div class="row" style="margin-top:12px"><button onclick="manualAdjust()">得点・アウトを手動調整</button></div></div><div class="panel"><h2>選手別打撃成績</h2><div class="stat" id="stats"></div><div class="muted">打率＝安打÷打数。打点は安打などで自動計算し、実際と違う場合は修正できます。犠打・犠飛など細かな公式記録には未対応です。</div></div><div id="cameraGuide90" class="cameraGuide90" role="dialog" aria-modal="true" aria-label="オーダー表撮影" hidden>
  <div class="camHead90"><b>オーダー表を撮影</b><button id="closeGuide90" type="button">閉じる</button></div>
  <div class="camInstruction90" id="cameraStatus90" role="status">カメラを準備しています…</div>
  <div id="camStage90" class="camStage90"><video id="camVideo90" autoplay muted playsinline></video><div id="camFrame90" class="camFrame90" aria-hidden="true"><span class="tl"></span><span class="tr"></span><span class="bl"></span><span class="br"></span></div></div>
@@ -830,24 +849,35 @@ function renderPhotoRoster(){
   const u=photoForSlot92(slot),allowed=faceAllowed92(p);
   return '<div class="photoSlot92">'+(faceImage92(u)||'<span class="photoBlank92">'+esc(p.number?'#'+p.number:'写真なし')+'</span>')+
    '<span class="grow"><b>'+esc(label+' '+p.name)+'</b> #'+esc(p.number)+(allowed?'':'<br><small>同姓同名を区別してください</small>')+'</span>'+
-   (allowed?'<label class="photoPick92">選択<input type="file" accept="image/*,.heic,.heif" data-face="'+slot+'"></label><label class="photoPick92">撮影<input type="file" accept="image/*" capture="environment" data-face="'+slot+'"></label>':'')+
+   (allowed?'<button type="button" data-face-slot93="'+slot+'">'+(u?'写真を変更':'写真を登録')+'</button>':'')+
    (u?'<button type="button" data-delete-face="'+slot+'">削除</button>':'')+'</div>';
  }).join(''):'<p class="muted">先に自チームの名前をオーダー登録してください。顔写真の登録は任意です。</p>';
- box.querySelectorAll('[data-face]').forEach(el=>el.addEventListener('change',e=>{const f=e.target.files?.[0];e.target.value='';if(f)saveFaceSlot92(el.dataset.face,f);}));
+ box.querySelectorAll('[data-face-slot93]').forEach(el=>el.onclick=()=>{syncFaceTarget93();$('faceTarget93').value=el.dataset.faceSlot93;updateFacePicker93();const x=faceSlot92(el.dataset.faceSlot93);setFaceStatus93((x?.p.name||'選手')+'さんの写真を選択してください。');$('faceUpload93').scrollIntoView({behavior:'smooth',block:'start'});});
  box.querySelectorAll('[data-delete-face]').forEach(el=>el.onclick=()=>deleteFaceSlot92(el.dataset.deleteFace));
- $('faceBatchInput92').disabled=!slots.some(x=>faceAllowed92(x.p))||faceBatchBusy92;
+ syncFaceTarget93();
 }
-function openPhotoDB(){return new Promise((resolve,reject)=>{let req=indexedDB.open('softball-private-photos-v7',1);req.onupgradeneeded=()=>req.result.createObjectStore('photos');req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)})}
+function openPhotoDB(){return new Promise((resolve,reject)=>{
+ let done=false,req,timer=setTimeout(()=>fail(Error('端末の写真保存領域に接続できません。アプリを開き直して再試行してください。')),10000);
+ const fail=e=>{if(done)return;done=true;clearTimeout(timer);reject(e);};
+ try{
+  req=indexedDB.open('softball-private-photos-v7',1);
+  req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('photos'))req.result.createObjectStore('photos');};
+  req.onsuccess=()=>{if(done){req.result.close();return;}done=true;clearTimeout(timer);const db=req.result;db.onversionchange=()=>{db.close();if(photoDB===db)photoDB=null;};resolve(db);};
+  req.onerror=()=>fail(req.error||Error('端末内の写真保存領域を開けませんでした'));
+  req.onblocked=()=>fail(Error('別の画面で写真保存領域が使用されています。アプリを開き直してください。'));
+ }catch(e){fail(e);}
+})}
 async function loadPhotos(){
  const epoch=++faceLoadEpoch92,context=faceContext92(),slots=faceSlots92().filter(x=>faceAllowed92(x.p)).map(x=>({slot:x.slot,identity:faceIdentity92(x.p),key:faceKey92(x.p),legacy:legacyFaceKey92(x.p)}));
  try{
   photoDB=photoDB||await openPhotoDB();
-  const get=key=>new Promise(resolve=>{if(!key)return resolve(undefined);let req=photoDB.transaction('photos').objectStore('photos').get(key);req.onsuccess=()=>resolve(req.result);req.onerror=()=>resolve(null);});
+  const get=key=>new Promise((resolve,reject)=>{if(!key)return resolve(undefined);let timer=setTimeout(()=>reject(Error('写真の読み込みがタイムアウトしました')),7000);try{let req=photoDB.transaction('photos').objectStore('photos').get(key);req.onsuccess=()=>{clearTimeout(timer);resolve(req.result);};req.onerror=()=>{clearTimeout(timer);reject(req.error||Error('写真の読み込みに失敗しました'));};}catch(e){clearTimeout(timer);reject(e);}});
   const vals=await Promise.all(slots.map(async x=>{const data=await get(x.key);return data===undefined?get(x.legacy):data;}));
-  if(epoch!==faceLoadEpoch92||context!==faceContext92())return;
+  if(epoch!==faceLoadEpoch92||context!==faceContext92())return false;
   faceBindings92={};photoUrls={};loadedFaceContext92=context;
   vals.forEach((url,i)=>{if(!validFaceData92(url))return;const x=slots[i];faceBindings92[x.slot]={identity:x.identity,url};if(x.slot.startsWith('s'))photoUrls[Number(x.slot.slice(1))]=url;});
- }catch(e){console.warn('写真の読み込みに失敗',e);}
+  return true;
+ }catch(e){console.warn('写真の読み込みに失敗',e);return false;}
 }
 async function decodePhoto87(file){
  if(typeof createImageBitmap==='function'){
@@ -860,64 +890,162 @@ async function decodePhoto87(file){
   return {source:img,width:img.naturalWidth,height:img.naturalHeight,close:()=>URL.revokeObjectURL(url)};
  }catch(e){URL.revokeObjectURL(url);throw e;}
 }
+/* Face photos are decoded on-device, independently from order-form OCR. */
+function faceImageElement93(src){
+ return new Promise((resolve,reject)=>{
+  const img=new Image();let done=false,timer=setTimeout(()=>finish(Error('画像の準備に時間がかかりすぎています')),8000);
+  function finish(error){if(done)return;done=true;clearTimeout(timer);img.onload=img.onerror=null;if(error){img.src='';reject(error);}else resolve(img);}
+  img.onload=()=>img.naturalWidth&&img.naturalHeight?finish():finish(Error('画像サイズを読み取れませんでした'));
+  img.onerror=()=>finish(Error('この画像形式を表示できません'));
+  img.src=src;
+ });
+}
+function faceReadData93(file){return new Promise((resolve,reject)=>{
+ const fr=new FileReader();let timer=setTimeout(()=>{try{fr.abort();}catch(e){}reject(Error('写真の読み込みがタイムアウトしました'));},8000);
+ fr.onload=()=>{clearTimeout(timer);resolve(fr.result);};fr.onerror=fr.onabort=()=>{clearTimeout(timer);reject(fr.error||Error('写真を読み込めませんでした'));};
+ try{fr.readAsDataURL(file);}catch(e){clearTimeout(timer);reject(e);}
+});}
+async function decodeFace93(file){
+ let url=null;
+ try{url=URL.createObjectURL(file);const img=await faceImageElement93(url);return {source:img,width:img.naturalWidth,height:img.naturalHeight,close:()=>{URL.revokeObjectURL(url);img.src='';}};}catch(e){if(url)URL.revokeObjectURL(url);}
+ if(typeof createImageBitmap==='function'){
+  try{
+   let timeout,expired=false;
+   const bitmap=await Promise.race([Promise.resolve().then(()=>createImageBitmap(file)).then(b=>{if(expired){b.close();throw Error('画像の変換がタイムアウトしました');}return b;}),new Promise((_,reject)=>{timeout=setTimeout(()=>{expired=true;reject(Error('画像の変換がタイムアウトしました'));},8000);})]).finally(()=>clearTimeout(timeout));
+   if(bitmap.width&&bitmap.height)return {source:bitmap,width:bitmap.width,height:bitmap.height,close:()=>bitmap.close()};bitmap.close();
+  }catch(e){}
+ }
+ if(typeof FileReader==='function'&&file.size<=32*1024*1024){
+  try{const data=await faceReadData93(file),img=await faceImageElement93(data);return {source:img,width:img.naturalWidth,height:img.naturalHeight,close:()=>{img.src='';}};}catch(e){}
+ }
+ throw Error('この画像を開けませんでした。iPhoneの元写真をJPEGまたはPNGとして選び直してください。');
+}
+function writeFaceDB93(key,data){
+ return new Promise((resolve,reject)=>{
+  let tx,done=false,timer=setTimeout(()=>{if(done)return;try{tx?.abort();}catch(e){}finish(Error('端末内の保存結果を確認できませんでした。再試行してください。'));},12000);
+  function finish(error){if(done)return;done=true;clearTimeout(timer);error?reject(error):resolve();}
+  try{
+   tx=photoDB.transaction('photos','readwrite');tx.oncomplete=()=>finish();tx.onerror=tx.onabort=()=>finish(tx.error||Error('端末内の写真保存に失敗しました。空き容量を確認してください。'));
+   tx.objectStore('photos').put(data,key);
+  }catch(e){finish(e);}
+ });
+}
 async function storeFace92(p,file){
- if(!file)throw Error('写真を選択してください');
+ if(!file||!file.size)throw Error('写真データを取得できませんでした。もう一度写真を選んでください。');
  if(file.type&&!file.type.startsWith('image/')&&!/\.(heic|heif|jpg|jpeg|png|webp)$/i.test(file.name||''))throw Error('画像ファイルを選んでください');
  if(!normalizeName89(p?.name))throw Error('選手名を先に登録してください');const key=faceKey92(p),context=faceContext92();
- let image=await decodePhoto87(file),data;
+ let image=await decodeFace93(file),data;
  try{
   let canvas=document.createElement('canvas'),scale=Math.min(1,300/Math.max(image.width,image.height));canvas.width=Math.max(1,Math.round(image.width*scale));canvas.height=Math.max(1,Math.round(image.height*scale));
-  const ctx=canvas.getContext('2d');ctx.fillStyle='white';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(image.source,0,0,canvas.width,canvas.height);data=canvas.toDataURL('image/jpeg',.86);
+  const ctx=canvas.getContext('2d');if(!ctx)throw Error('写真の変換に必要なメモリを確保できませんでした');ctx.fillStyle='white';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(image.source,0,0,canvas.width,canvas.height);data=canvas.toDataURL('image/jpeg',.86);canvas.width=canvas.height=1;
  }finally{image.close();}
  if(!validFaceData92(data))throw Error('画像を変換できませんでした');
- if(!window.scoreWriteAllowed88?.()||context!==faceContext92())throw Error('入力権・メンバーを確認してください');
+ if(!window.scoreWriteAllowed88?.()||context!==faceContext92())throw Error('入力権・メンバーを確認してから再試行してください。写真の選択は保持しています。');
  photoDB=photoDB||await openPhotoDB();
- await new Promise((resolve,reject)=>{let tx=photoDB.transaction('photos','readwrite');tx.objectStore('photos').put(data,key);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error);});
-}
-async function saveFaceSlot92(slot,file){
- const x=faceSlot92(slot);if(!x||!faceAllowed92(x.p)||!window.scoreWriteAllowed88?.())return;
- if(!confirm(x.p.name+'さんの顔写真'+(photoForSlot92(slot)?'を差し替え':'')+'を登録しますか？ 保護者の同意済みの写真を選んでください。'))return;
- try{await storeFace92({...x.p},file);await loadPhotos();render();$('faceStatus92').textContent=x.p.name+'さんの顔写真を保存しました。';}
- catch(e){$('faceStatus92').textContent='写真を保存できませんでした。JPEG・PNGの元画像と入力権を確認してください。';}
+ if(!window.scoreWriteAllowed88?.()||context!==faceContext92())throw Error('入力権・メンバーを確認してから再試行してください。');
+ await writeFaceDB93(key,data);
+ // A completed write is visible immediately, even if the subsequent full reload fails.
+ if(context===faceContext92()){
+  const x=faceSlots92().find(x=>faceIdentity92(x.p)===faceIdentity92(p)&&faceAllowed92(x.p));
+  if(x){++faceLoadEpoch92;if(loadedFaceContext92!==context){faceBindings92={};photoUrls={};}loadedFaceContext92=context;faceBindings92[x.slot]={identity:faceIdentity92(p),url:data};if(x.slot.startsWith('s'))photoUrls[Number(x.slot.slice(1))]=data;}
+ }
+ return data;
 }
 async function deleteFaceSlot92(slot){
- const x=faceSlot92(slot);if(!x||!faceAllowed92(x.p)||!window.scoreWriteAllowed88?.()||!confirm(x.p.name+'さんの顔写真を削除しますか？'))return;
+ const x=faceSlot92(slot);if(!x||!faceAllowed92(x.p)){setFaceStatus93('選手名を確認してください。',true);return;}
+ if(!window.scoreWriteAllowed88?.()){setFaceStatus93('入力権を確認してから写真を削除してください。',true);return;}
+ if(!confirm(x.p.name+'さんの顔写真を削除しますか？'))return;
  try{photoDB=photoDB||await openPhotoDB();await new Promise((resolve,reject)=>{let tx=photoDB.transaction('photos','readwrite');const store=tx.objectStore('photos'),legacy=legacyFaceKey92(x.p);store.put('',faceKey92(x.p));if(legacy)store.delete(legacy);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error);});await loadPhotos();render();}
  catch(e){alert('写真を削除できませんでした。');}
 }
+let faceTargetsSignature93='',faceIntent93={};
+const facePickers93=['faceSingleInput93','faceCameraInput93','faceBatchInput92'];
+function setFaceStatus93(message,error=false){const el=$('faceStatus92');el.textContent=message;el.dataset.error=String(error);}
+function updateFacePicker93(){
+ const available=faceSlots92().some(x=>faceAllowed92(x.p));
+ for(const id of facePickers93)$(id).disabled=!available||faceBatchBusy92;
+ $('faceTarget93').disabled=!available||faceBatchBusy92;
+}
+function syncFaceTarget93(){
+ const slots=faceSlots92().filter(x=>faceAllowed92(x.p)),signature=JSON.stringify(slots.map(x=>[x.slot,faceIdentity92(x.p),x.label]));
+ const sel=$('faceTarget93');
+ if(signature!==faceTargetsSignature93){
+  const previous=sel.value,oldIdentity=sel.selectedOptions[0]?.dataset.identity;
+  sel.innerHTML='<option value="">選手を指定</option>'+slots.map(x=>'<option value="'+x.slot+'" data-identity="'+esc(faceIdentity92(x.p))+'">'+esc(x.label+' '+x.p.name+' #'+(x.p.number||''))+'</option>').join('');
+  const prev=slots.find(x=>x.slot===previous&&faceIdentity92(x.p)===oldIdentity);sel.value=prev?.slot||(slots.length===1?slots[0].slot:'');faceTargetsSignature93=signature;
+ }
+ updateFacePicker93();
+ if(!slots.length&&!faceBatch92.length&&!faceBatchBusy92)setFaceStatus93('先に自チームの選手名をオーダー登録してください。');
+}
+function faceIntentNow93(id){
+ const slot=id==='faceBatchInput92'?'':$('faceTarget93').value,x=faceSlot92(slot);
+ return {slot:x?.slot||'',identity:x?faceIdentity92(x.p):'',context:faceContext92()};
+}
 function clearFaceBatch92(){
  if(faceBatchBusy92)return;
- for(const item of faceBatch92)URL.revokeObjectURL(item.url);
- faceBatch92=[];$('faceBatchBox92').hidden=true;$('faceBatchList92').replaceChildren();
+ for(const item of faceBatch92)if(item.url)URL.revokeObjectURL(item.url);
+ faceBatch92=[];$('faceBatchBox92').hidden=true;$('faceBatchList92').replaceChildren();$('faceConsent93').checked=false;
 }
 function drawFaceBatch92(){
  const box=$('faceBatchList92'),slots=faceSlots92().filter(x=>faceAllowed92(x.p));
  $('faceBatchBox92').hidden=!faceBatch92.length;
- box.innerHTML=faceBatch92.map((item,i)=>'<div class="faceBatchRow92"><img src="'+esc(item.url)+'" alt="顔写真 '+(i+1)+'"><select aria-label="写真 '+(i+1)+'の選手" data-face-batch="'+i+'"'+(faceBatchBusy92?' disabled':'')+'><option value="">選手を指定</option>'+slots.map(x=>'<option value="'+x.slot+'"'+(x.slot===item.slot?' selected':'')+'>'+esc(x.label+' '+x.p.name+' #'+(x.p.number||''))+'</option>').join('')+'</select></div>').join('');
+ box.innerHTML=faceBatch92.map((item,i)=>'<div class="faceBatchRow92"><div class="facePreview93">'+(item.url?'<img src="'+esc(item.url)+'" alt="顔写真 '+(i+1)+'" data-preview93>':'写真 '+(i+1))+'</div><select aria-label="写真 '+(i+1)+'の選手" data-face-batch="'+i+'"'+(faceBatchBusy92?' disabled':'')+'><option value="">選手を指定</option>'+slots.map(x=>'<option value="'+x.slot+'"'+(x.slot===item.slot&&item.identity===faceIdentity92(x.p)?' selected':'')+'>'+esc(x.label+' '+x.p.name+' #'+(x.p.number||''))+'</option>').join('')+'</select></div>').join('');
+ box.querySelectorAll('[data-preview93]').forEach(img=>{const fallback=()=>{img.parentElement.textContent='写真選択済み';};img.onerror=fallback;if(img.complete&&!img.naturalWidth)fallback();});
  box.querySelectorAll('[data-face-batch]').forEach(el=>el.onchange=()=>{const item=faceBatch92[Number(el.dataset.faceBatch)];if(item){item.slot=el.value;item.identity=faceIdentity92(faceSlot92(el.value)?.p);}});
- $('saveFaces92').disabled=faceBatchBusy92;$('clearFaces92').disabled=faceBatchBusy92;
+ $('saveFaces92').disabled=faceBatchBusy92;$('clearFaces92').disabled=faceBatchBusy92;$('faceConsent93').disabled=faceBatchBusy92;
 }
-$('faceBatchInput92').addEventListener('change',e=>{
- const files=Array.from(e.target.files||[]);e.target.value='';if(!files.length||faceBatchBusy92)return;
- if(files.length>30){alert('一度に選べる写真は30枚までです。');return;}
- clearFaceBatch92();faceBatch92=files.map(file=>({file,url:URL.createObjectURL(file),slot:'',identity:'',context:faceContext92()}));drawFaceBatch92();$('faceStatus92').textContent='顔写真ごとに選手を指定してください。';
-});
-$('clearFaces92').onclick=()=>{clearFaceBatch92();$('faceStatus92').textContent='写真の選択を取り消しました。';};
+function queueFaceFiles93(files,intent){
+ if(!files.length){setFaceStatus93('写真の選択がキャンセルされました。');return;}
+ if(faceBatchBusy92){setFaceStatus93('写真保存中です。完了してから選び直してください。',true);return;}
+ if(files.length>30){setFaceStatus93('一度に選べる写真は30枚までです。',true);return;}
+ const context=faceContext92();
+ if(!intent||intent.context!==context){
+  setFaceStatus93('写真選択中に試合またはメンバーが変更されました。対象選手を確認して写真を選び直してください。',true);return;
+ }
+ const x=intent.slot?faceSlot92(intent.slot):null,assigned=files.length===1&&x&&intent.identity===faceIdentity92(x.p)&&faceAllowed92(x.p);
+ clearFaceBatch92();faceBatch92=files.map(file=>{let url='';try{url=URL.createObjectURL(file);}catch(e){}return {file,url,slot:assigned?x.slot:'',identity:assigned?intent.identity:'',context};});
+ drawFaceBatch92();
+ setFaceStatus93(files.length+'枚の写真を選択しました。'+(assigned?x.p.name+'さんの写真です。':'各写真の選手を指定してください。')+' 同意を確認して「写真を保存」を押してください。');
+ $('faceBatchBox92').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+$('faceTarget93').addEventListener('change',()=>{const x=faceSlot92($('faceTarget93').value);setFaceStatus93(x?x.p.name+'さんの写真を選択してください。':'写真を選択すると、後から選手を指定できます。');});
+for(const id of facePickers93){
+ const el=$(id);
+ el.addEventListener('click',()=>{faceIntent93[id]=faceIntentNow93(id);setFaceStatus93('写真選択画面を開いています…');});
+ const selected=e=>{
+  const files=Array.from(e.currentTarget.files||[]);if(!files.length)return;
+  const intent=faceIntent93[id]||faceIntentNow93(id);e.currentTarget.value='';delete faceIntent93[id];
+  try{queueFaceFiles93(files,intent);}catch(err){setFaceStatus93('写真の選択結果を表示できませんでした。もう一度選択してください。',true);}
+ };
+ el.addEventListener('input',selected);el.addEventListener('change',selected);
+ el.addEventListener('cancel',()=>{delete faceIntent93[id];setFaceStatus93('写真選択をキャンセルしました。');});
+}
+$('clearFaces92').onclick=()=>{clearFaceBatch92();setFaceStatus93('写真の選択を取り消しました。');};
 $('saveFaces92').onclick=async()=>{
- if(faceBatchBusy92||!faceBatch92.length||!window.scoreWriteAllowed88?.())return;
+ if(faceBatchBusy92)return;
+ if(!faceBatch92.length){setFaceStatus93('写真を選択してください。',true);return;}
+ if(!window.scoreWriteAllowed88?.()){setFaceStatus93('入力権の再確認中です。チーム画面で入力権を確認し、もう一度「写真を保存」を押してください。写真の選択は保持しています。',true);return;}
+ if(!$('faceConsent93').checked){setFaceStatus93('保護者の同意を確認してチェックを入れてください。',true);return;}
  const context=faceContext92(),assignments=faceBatch92.map(item=>({item,x:faceSlot92(item.slot)}));
- if(assignments.some(a=>!a.x||!faceAllowed92(a.x.p)||a.item.identity!==faceIdentity92(a.x.p)||a.item.context!==context))return alert('全ての写真に選手を指定してください。メンバーが変わった場合は選び直してください。');
- if(new Set(assignments.map(a=>a.x.slot)).size!==assignments.length)return alert('同じ選手に複数の写真が指定されています。');
- if(!confirm(assignments.length+'枚の顔写真を登録しますか？ 既存写真は差し替えます。全員の保護者の同意を確認してください。'))return;
- faceBatchBusy92=true;drawFaceBatch92();$('faceBatchInput92').disabled=true;let completed=0;
+ if(assignments.some(a=>!a.x||!faceAllowed92(a.x.p)||a.item.identity!==faceIdentity92(a.x.p)||a.item.context!==context)){setFaceStatus93('全ての写真に選手を指定してください。メンバーが変わった場合は写真を選び直してください。',true);return;}
+ if(new Set(assignments.map(a=>a.x.slot)).size!==assignments.length){setFaceStatus93('同じ選手に複数の写真が指定されています。',true);return;}
+ faceBatchBusy92=true;drawFaceBatch92();updateFacePicker93();let completed=0,failure='';
  try{
   for(const {item,x} of assignments){
-   if(context!==faceContext92()||!window.scoreWriteAllowed88?.())throw Error('メンバーまたは入力権が変更されました');
-   await storeFace92({...x.p},item.file);URL.revokeObjectURL(item.url);faceBatch92=faceBatch92.filter(q=>q!==item);completed++;
-   $('faceStatus92').textContent=completed+'/'+assignments.length+'枚 保存済み';
+   if(context!==faceContext92()||!window.scoreWriteAllowed88?.())throw Error('メンバーまたは入力権が変更されました。選択を保持しています。');
+   setFaceStatus93((completed+1)+'/'+assignments.length+'枚目：'+x.p.name+'さんの写真を変換・保存中…');
+   await storeFace92({...x.p},item.file);
+   if(item.url)URL.revokeObjectURL(item.url);faceBatch92=faceBatch92.filter(q=>q!==item);completed++;
+   renderPhotoRoster();drawFaceBatch92();
   }
- }catch(e){$('faceStatus92').textContent=completed+'枚保存済み。残りは写真・入力権を確認して再試行してください。';}
- finally{faceBatchBusy92=false;await loadPhotos();render();drawFaceBatch92();}
+ }catch(e){failure=e?.message||'写真を保存できませんでした。';}
+ finally{
+  faceBatchBusy92=false;updateFacePicker93();drawFaceBatch92();
+  if(!faceBatch92.length)$('faceConsent93').checked=false;
+  if(failure)setFaceStatus93(completed+'枚保存済み。'+failure,true);
+  else setFaceStatus93(completed+'枚の顔写真を端末に保存しました。出塁時にも表示されます。');
+  try{render();await loadPhotos();render();}catch(e){console.warn('顔写真の表示更新に失敗',e);}
+ }
 };
 function exportPhotos(){
  const data={version:2,photos:faceSlots92().map(({p,slot})=>({name:p.name,number:p.number,photo:photoForSlot92(slot)})).filter(x=>x.photo)};
